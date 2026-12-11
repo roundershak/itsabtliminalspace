@@ -9,6 +9,8 @@
   python3 lw.py audio  <id> [--format ...] [--vo ...]
   python3 lw.py mux    <id> [--format ...] [--vo ...]
   python3 lw.py build  <id> [--format ...] [--vo ...] [--preview]      # voiceover -> render -> audio -> mux
+  python3 lw.py sound plan|generate|mix|export <id> [--mode peaceful|backrooms|dreamcore] [--vo ...]
+       audio studio (projects with an audio.json): cue-sheet mix, QC report, deliverable bundle
 
 Voiceover modes: 'kokoro' (local TTS), 'human' (your recording in voiceover/<id>/human/), 'none' (ambient).
 The visual timeline of a narrated project is driven by the voiceover timing, so switching to your own
@@ -23,9 +25,11 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
 PROJ = ROOT / 'projects'
 BUILD = ROOT / 'build'
 EXPORTS = ROOT / 'exports'
@@ -82,7 +86,7 @@ def step_events(pid, fmt, mode):
     return out
 
 
-def step_render(pid, fmt, mode, preview=False, jobs=1):
+def step_render(pid, fmt, mode, preview=False, jobs=1, parallel=None):
     """Render the picture. With jobs > 1 the frame range is split across parallel renderer processes
     (SwiftShader uses ~1.5 cores each) and the segments are concatenated losslessly."""
     out = BUILD / pid / f'video_{tag(fmt, mode)}{"_preview" if preview else ""}.mp4'
@@ -102,17 +106,36 @@ def step_render(pid, fmt, mode, preview=False, jobs=1):
     fps = cfg_of(pid).get('fps', 30)
     total = round(ev['duration'] * fps)
     edges = [round(total * i / jobs) for i in range(jobs + 1)]
-    segs, procs = [], []
+    def frames(path):
+        if not path.exists():
+            return -1
+        r = subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', str(path)],
+                           capture_output=True, text=True)
+        try:
+            return int(r.stdout.strip())
+        except ValueError:
+            return -1
+    segs, todo = [], []
     for i in range(jobs):
         seg = out.with_name(out.stem + f'.part{i}.mp4')
-        log = open(out.with_name(out.stem + f'.part{i}.log'), 'w')
-        cmd = [str(c) for c in base + ['--out', seg, '--start', edges[i], '--end', edges[i + 1]]]
-        print('$', ' '.join(cmd))
-        procs.append(subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT))
         segs.append(seg)
-    codes = [p.wait() for p in procs]
-    if any(codes):
-        sys.exit(f'render failed: exit codes {codes}; see {out.stem}.part*.log')
+        if frames(seg) == edges[i + 1] - edges[i]:
+            print(f'  part{i}: complete ({edges[i + 1] - edges[i]} frames) — reused')
+            continue
+        todo.append(i)
+    running = []
+    limit = parallel or jobs
+    for i in todo:
+        while len([p for p in running if p.poll() is None]) >= limit:
+            time.sleep(5)
+        log = open(out.with_name(out.stem + f'.part{i}.log'), 'w')
+        cmd = [str(c) for c in base + ['--out', segs[i], '--start', edges[i], '--end', edges[i + 1]]]
+        print('$', ' '.join(cmd), flush=True)
+        running.append(subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT))
+    codes = [p.wait() for p in running]
+    bad = [i for i in range(jobs) if frames(segs[i]) != edges[i + 1] - edges[i]]
+    if any(codes) or bad:
+        sys.exit(f'render incomplete: parts {bad} (exit codes {codes}); rerun the same command to resume')
     lst = out.with_name(out.stem + '.concat.txt')
     lst.write_text(''.join(f"file '{s.name}'\n" for s in segs))
     run(['ffmpeg', '-y', '-hide_banner', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', '-movflags', '+faststart', out])
@@ -126,8 +149,16 @@ def step_render(pid, fmt, mode, preview=False, jobs=1):
     return out
 
 
+def studio_enabled(pid):
+    return (PROJ / pid / 'audio.json').exists()
+
+
 def step_audio(pid, fmt, mode):
     cfg = cfg_of(pid)
+    if studio_enabled(pid):
+        from audio.studio import run as studio
+        studio.cmd_generate(pid)
+        return studio.cmd_mix(pid, fmt, mode) / 'final_mix.wav'
     events = step_events(pid, fmt, mode)
     out = BUILD / pid / f'audio_{tag(fmt, mode)}'
     spec = importlib.util.spec_from_file_location(f'sound_{pid.replace("-", "_")}', PROJ / pid / 'sound.py')
@@ -158,6 +189,11 @@ def step_mux(pid, fmt, mode, preview=False):
             video = alt
         else:
             sys.exit(f'missing {video}; run: lw.py render {pid} --format {fmt} --vo {mode}')
+    if studio_enabled(pid):
+        from audio.studio import run as studio
+        bundle = studio.cmd_export(pid, fmt, mode)
+        verify(bundle / 'final_video.mp4')
+        return [bundle / 'final_video.mp4']
     mix = BUILD / pid / f'audio_{tag(fmt, mode)}' / 'mix.wav'
     if not mix.exists():
         mix = step_audio(pid, fmt, mode)
@@ -239,19 +275,35 @@ def cmd_new(pid, title, mode, narrated):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['status', 'new', 'voiceover', 'stills', 'render', 'audio', 'mux', 'build'])
+    ap.add_argument('cmd', choices=['status', 'new', 'voiceover', 'stills', 'render', 'audio', 'mux', 'build', 'sound'])
     ap.add_argument('project', nargs='?')
+    ap.add_argument('project2', nargs='?')
     ap.add_argument('--format', default=None, choices=['vertical', 'horizontal'])
     ap.add_argument('--vo', default=None, choices=['kokoro', 'human', 'none'])
     ap.add_argument('--voice'); ap.add_argument('--speed', type=float)
     ap.add_argument('--preview', action='store_true')
-    ap.add_argument('--jobs', type=int, default=1, help='parallel renderer processes')
+    ap.add_argument('--jobs', type=int, default=1, help='split the render into N segments (resumable)')
+    ap.add_argument('--parallel', type=int, default=None, help='max segments rendering at once (default: all)')
     ap.add_argument('--at', default='0'); ap.add_argument('--scale', type=float, default=.5)
     ap.add_argument('--title'); ap.add_argument('--mode', choices=['peaceful', 'backrooms', 'dreamcore'], default='peaceful')
     ap.add_argument('--narrated', action='store_true')
     a = ap.parse_args()
     if a.cmd == 'status':
         return cmd_status()
+    if a.cmd == 'sound':
+        sub, pid = a.project, a.project2
+        sys.path.insert(0, str(ROOT))
+        from audio.studio import run as studio
+        c = cfg_of(pid); fmt = a.format or c['formats'][0]; vo = a.vo or c.get('voiceover', {}).get('mode', 'none')
+        if sub == 'plan':
+            return studio.cmd_plan(pid, a.mode, vo)
+        if sub == 'generate':
+            return studio.cmd_generate(pid)
+        if sub == 'mix':
+            return studio.cmd_mix(pid, fmt, vo)
+        if sub == 'export':
+            return studio.cmd_export(pid, fmt, vo)
+        sys.exit('sound subcommands: plan, generate, mix, export')
     if not a.project:
         sys.exit('project id required')
     if a.cmd == 'new':
@@ -264,7 +316,7 @@ def main():
     elif a.cmd == 'stills':
         cmd_stills(a.project, fmt, mode, a.at, a.scale)
     elif a.cmd == 'render':
-        step_render(a.project, fmt, mode, a.preview, a.jobs)
+        step_render(a.project, fmt, mode, a.preview, a.jobs, a.parallel)
     elif a.cmd == 'audio':
         step_audio(a.project, fmt, mode)
     elif a.cmd == 'mux':
@@ -272,7 +324,7 @@ def main():
     elif a.cmd == 'build':
         if mode != 'none':
             step_voiceover(a.project, mode, a.voice, a.speed)
-        step_render(a.project, fmt, mode, a.preview, a.jobs)
+        step_render(a.project, fmt, mode, a.preview, a.jobs, a.parallel)
         step_audio(a.project, fmt, mode)
         step_mux(a.project, fmt, mode, a.preview)
 

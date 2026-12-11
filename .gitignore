@@ -9,3 +9,9 @@ __pycache__/
 voiceover/*/kokoro/*.wav
 voiceover/*/human/narration.*
 exports/**/*.wav
+audio/models/venv-*/
+audio/models/weights/
+audio/models/moss-tts-src/
+audio/generated/
+audio/mixes/
+audio/library/

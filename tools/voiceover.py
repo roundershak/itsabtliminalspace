@@ -154,25 +154,21 @@ def ensure_kokoro_models():
         subprocess.run(['curl', '-fSL', '-o', str(p), KOKORO_URLS[p]], check=True)
 
 
-def kokoro_render(project: str, script: dict, voice='af_heart', speed=0.92, lang='en-us', lead_in=0.6):
-    try:
-        from kokoro_onnx import Kokoro
-    except ImportError:
-        sys.exit('kokoro-onnx is not installed. Run: pip install kokoro-onnx soundfile')
-    ensure_kokoro_models()
-    k = Kokoro(str(KOKORO_MODEL), str(KOKORO_VOICES))
-    if voice not in k.get_voices():
-        sys.exit(f'unknown voice {voice}. Available: {", ".join(sorted(k.get_voices()))}')
+def kokoro_render(project: str, script: dict, voice='af_heart', speed=0.92, lang='en-us', lead_in=0.6, backend_cfg=None):
+    from audio.studio.voice import tts_backend
+    if (backend_cfg or {}).get('backend', 'kokoro-onnx') == 'kokoro-onnx':
+        ensure_kokoro_models()
+    tts = tts_backend(backend_cfg)
+    available = tts.voices()
+    if available and voice not in available:
+        sys.exit(f'unknown voice {voice}. Available: {", ".join(available)}')
     pron = script.get('pronunciations', {})
     pieces, segments = [], []
     t = lead_in
     pieces.append(np.zeros(int(lead_in * SR), np.float32))
     for seg in script['segments']:
         text = apply_pronunciations(seg['text'], pron)
-        if seg.get('phonemes'):
-            audio, sr = k.create(seg['phonemes'], voice=voice, speed=seg.get('speed', speed), lang=lang, is_phonemes=True)
-        else:
-            audio, sr = k.create(text, voice=voice, speed=seg.get('speed', speed), lang=lang)
+        audio, sr = tts.synthesize(text, voice=voice, speed=seg.get('speed', speed), lang=lang, phonemes=seg.get('phonemes'))
         audio = np.asarray(audio, np.float32)
         if sr != SR:
             from scipy.signal import resample_poly
@@ -209,15 +205,15 @@ def detect_pauses(path: Path, noise_db=-38, min_pause=0.35):
     return list(zip(starts, ends))
 
 
-def human_timing(project: str, script: dict, path: Path):
-    x = read(path)  # read-only; the original file is never rewritten
+def human_timing(project: str, script: dict, path: Path, lead_trim=0.0):
+    x = read(path)  # the processed copy (the original recording is never rewritten)
     dur = len(x) / SR
     segs = script['segments']
     cues = path.parent / 'cues.txt'
     bounds = None
     if cues.exists():
         rows = [l.split('\t') for l in cues.read_text().strip().splitlines() if l.strip()]
-        by_id = {r[2].strip(): (float(r[0]), float(r[1])) for r in rows if len(r) >= 3}
+        by_id = {r[2].strip(): (float(r[0]) - lead_trim, float(r[1]) - lead_trim) for r in rows if len(r) >= 3}
         if all(s['id'] in by_id for s in segs):
             out = []
             for i, s in enumerate(segs):
@@ -259,13 +255,17 @@ def run(project: str, mode: str, voice=None, speed=None, tail=None):
     speed = float(speed or kcfg.get('speed', 0.92))
     tail = float(tail if tail is not None else vcfg.get('tail', 1.5))
     if mode == 'kokoro':
-        wav, segs, dur = kokoro_render(project, script, voice=voice, speed=speed, lang=script.get('language', 'en-us'))
+        wav, segs, dur = kokoro_render(project, script, voice=voice, speed=speed, lang=script.get('language', 'en-us'), backend_cfg=kcfg)
         method = f'kokoro:{voice}@{speed}'
     elif mode == 'human':
-        wav = find_human_recording(project)
-        if not wav:
+        src = find_human_recording(project)
+        if not src:
             sys.exit(f'No human recording found. Put it at voiceover/{project}/human/narration.wav (or .mp3/.m4a/.flac).')
-        segs, dur, method = human_timing(project, script, wav)
+        from audio.studio.voice import process_human
+        wav = ROOT / 'voiceover' / project / 'human_processed.wav'
+        rep = process_human(src, wav, vcfg.get('human_processing'))
+        print(f"processed copy -> {wav.relative_to(ROOT)} (trimmed {rep['trimmed_lead_s']}s lead, SNR≈{rep['analysis']['snr_estimate_db']} dB; original untouched)")
+        segs, dur, method = human_timing(project, script, wav, rep['trimmed_lead_s'])
     else:
         sys.exit('mode must be kokoro or human')
     total = dur + tail
