@@ -1,0 +1,18 @@
+{
+  "id": "p02-why-does-this-place-feel-familiar",
+  "title": "Why Does This Place Feel Familiar?",
+  "location": "The Threshold House",
+  "atmosphere": "C — Dreamcore / Liminal Mystery",
+  "content_format": "C — Exploration documentary (narrated)",
+  "formats": ["vertical"],
+  "fps": 30,
+  "duration": "from_voiceover",
+  "voiceover": {
+    "mode": "kokoro",
+    "tail": 1.2,
+    "kokoro": { "voice": "af_heart", "speed": 0.92 },
+    "human": { "file": "voiceover/p02-why-does-this-place-feel-familiar/human/narration.wav" }
+  },
+  "subtitles": { "burn_in_variant": true },
+  "audio": { "loudness_lufs": -14, "true_peak": -1.5, "music_duck_db": -8 }
+}

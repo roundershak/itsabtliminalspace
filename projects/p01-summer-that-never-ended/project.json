@@ -1,0 +1,14 @@
+{
+  "id": "p01-summer-that-never-ended",
+  "title": "The Summer That Never Ended",
+  "location": "The Halcyon Baths",
+  "atmosphere": "A — Peaceful Liminal",
+  "content_format": "A — Short atmospheric (no narration)",
+  "formats": ["vertical", "horizontal"],
+  "fps": 30,
+  "duration": 20,
+  "loop": true,
+  "voiceover": { "mode": "none" },
+  "subtitles": { "burn_in_variant": false },
+  "audio": { "loudness_lufs": -14, "true_peak": -1.5 }
+}

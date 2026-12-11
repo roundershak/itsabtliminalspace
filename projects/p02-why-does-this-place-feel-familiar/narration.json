@@ -1,0 +1,43 @@
+{
+  "title": "Why Does This Place Feel Familiar?",
+  "language": "en-us",
+  "notes": "Each segment is a story beat. The scene timeline is driven by these beat ids, so a human recording only needs the same beats in the same order. pause_after is silence (seconds) inserted after the line in the Kokoro render. pronunciations maps a word/phrase to a respelling used only for TTS (captions keep the original text); for exact control a segment may carry \"phonemes\" (IPA) instead.",
+  "pronunciations": {},
+  "segments": [
+    {
+      "id": "hook",
+      "text": "You've never walked down this hallway. So why does some part of you remember it?",
+      "pause_after": 0.9
+    },
+    {
+      "id": "threshold",
+      "text": "Hallways. Stairwells. Waiting rooms. Places built to be passed through, never to stay in.",
+      "pause_after": 0.8
+    },
+    {
+      "id": "purpose",
+      "text": "Full of people, you barely notice them. Empty, they lose their purpose. And a place without its purpose feels unfinished.",
+      "pause_after": 0.9
+    },
+    {
+      "id": "pattern",
+      "text": "Your memory doesn't keep every corridor you've ever walked. It keeps the pattern. Pale walls. Quiet light. A door at the far end.",
+      "pause_after": 0.9
+    },
+    {
+      "id": "match",
+      "text": "So when a new place fits that pattern, your brain whispers: I know this. Even though you don't. In one study, people felt déjà vu inside virtual rooms, simply because the layout echoed a room they had forgotten.",
+      "pause_after": 1.0
+    },
+    {
+      "id": "sky",
+      "text": "Familiar. Without a memory to belong to.",
+      "pause_after": 1.1
+    },
+    {
+      "id": "return",
+      "text": "Maybe you've never been here. But you've been almost here. Many times.",
+      "pause_after": 1.6
+    }
+  ]
+}

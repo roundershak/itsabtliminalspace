@@ -1,0 +1,24 @@
+{
+  "name": "liminal-worlds",
+  "version": "1.0.0",
+  "description": "Liminal Worlds \u2014 procedural production system for liminal-space videos",
+  "scripts": {
+    "render": "node engine/render.mjs",
+    "status": "python3 lw.py status"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roundershak/itsabtliminalspace.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/roundershak/itsabtliminalspace/issues"
+  },
+  "homepage": "https://github.com/roundershak/itsabtliminalspace#readme",
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "private": true,
+  "type": "module"
+}

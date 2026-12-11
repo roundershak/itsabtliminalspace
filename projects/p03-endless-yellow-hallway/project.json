@@ -1,0 +1,13 @@
+{
+  "id": "p03-endless-yellow-hallway",
+  "title": "The Endless Yellow Hallway",
+  "location": "The Meridian Annex",
+  "atmosphere": "B — Backrooms & Mystery",
+  "content_format": "B — Short exploration story (environmental storytelling, no narration)",
+  "formats": ["vertical"],
+  "fps": 30,
+  "duration": 56,
+  "voiceover": { "mode": "none", "note": "Told through signage and architecture. A narration.json can be added later; the pipeline will then offer kokoro/human modes." },
+  "subtitles": { "burn_in_variant": false },
+  "audio": { "loudness_lufs": -14, "true_peak": -1.5 }
+}

@@ -1,0 +1,11 @@
+node_modules/
+models/*.onnx
+models/*.bin
+exports/**/*.mp4
+exports/**/*.wav
+build/
+__pycache__/
+*.pyc
+voiceover/*/kokoro/*.wav
+voiceover/*/human/narration.*
+exports/**/*.wav

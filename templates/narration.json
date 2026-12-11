@@ -1,0 +1,11 @@
+{
+  "title": "",
+  "language": "en-us",
+  "notes": "One segment per story beat. The scene reads beat ids from the timeline (timeline.beats) to time its camera moves.",
+  "pronunciations": {},
+  "segments": [
+    { "id": "hook",   "text": "You've never been here before. So why does it feel like you remember it?", "pause_after": 0.9 },
+    { "id": "reveal", "text": "Write the next beat here.", "pause_after": 0.8 },
+    { "id": "end",    "text": "And the last line here.", "pause_after": 1.4 }
+  ]
+}

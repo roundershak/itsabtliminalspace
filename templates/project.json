@@ -1,0 +1,17 @@
+{
+  "id": "",
+  "title": "",
+  "location": "Name the place",
+  "atmosphere": "",
+  "content_format": "A — Short atmospheric | B — Narrated short | C — Exploration documentary | D — Long-form",
+  "formats": ["vertical"],
+  "fps": 30,
+  "duration": 20,
+  "voiceover": {
+    "mode": "none",
+    "tail": 1.2,
+    "kokoro": { "voice": "af_heart", "speed": 0.92 }
+  },
+  "subtitles": { "burn_in_variant": true },
+  "audio": { "loudness_lufs": -14, "true_peak": -1.5 }
+}

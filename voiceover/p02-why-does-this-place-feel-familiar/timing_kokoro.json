@@ -1,0 +1,259 @@
+{
+  "project": "p02-why-does-this-place-feel-familiar",
+  "mode": "kokoro",
+  "method": "kokoro:af_heart@0.92",
+  "audio": "voiceover/p02-why-does-this-place-feel-familiar/kokoro/af_heart_0.92.wav",
+  "voice_duration": 53.268,
+  "duration": 54.468,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You've never walked down this hallway. So why does some part of you remember it?",
+      "start": 0.6,
+      "speech_end": 4.589,
+      "end": 5.489
+    },
+    {
+      "id": "threshold",
+      "text": "Hallways. Stairwells. Waiting rooms. Places built to be passed through, never to stay in.",
+      "start": 5.489,
+      "speech_end": 11.143,
+      "end": 11.943
+    },
+    {
+      "id": "purpose",
+      "text": "Full of people, you barely notice them. Empty, they lose their purpose. And a place without its purpose feels unfinished.",
+      "start": 11.943,
+      "speech_end": 19.382,
+      "end": 20.282
+    },
+    {
+      "id": "pattern",
+      "text": "Your memory doesn't keep every corridor you've ever walked. It keeps the pattern. Pale walls. Quiet light. A door at the far end.",
+      "start": 20.282,
+      "speech_end": 28.611,
+      "end": 29.511
+    },
+    {
+      "id": "match",
+      "text": "So when a new place fits that pattern, your brain whispers: I know this. Even though you don't. In one study, people felt d\u00e9j\u00e0 vu inside virtual rooms, simply because the layout echoed a room they had forgotten.",
+      "start": 29.511,
+      "speech_end": 43.249,
+      "end": 44.249
+    },
+    {
+      "id": "sky",
+      "text": "Familiar. Without a memory to belong to.",
+      "start": 44.249,
+      "speech_end": 46.691,
+      "end": 47.791
+    },
+    {
+      "id": "return",
+      "text": "Maybe you've never been here. But you've been almost here. Many times.",
+      "start": 47.791,
+      "speech_end": 51.668,
+      "end": 54.468
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.6,
+      "end": 1.587,
+      "text": "You've never walked",
+      "beat": "hook"
+    },
+    {
+      "start": 1.587,
+      "end": 2.53,
+      "text": "down this hallway.",
+      "beat": "hook"
+    },
+    {
+      "start": 2.53,
+      "end": 3.602,
+      "text": "So why does some part",
+      "beat": "hook"
+    },
+    {
+      "start": 3.602,
+      "end": 4.589,
+      "text": "of you remember it?",
+      "beat": "hook"
+    },
+    {
+      "start": 5.489,
+      "end": 6.189,
+      "text": "Hallways.",
+      "beat": "threshold"
+    },
+    {
+      "start": 6.189,
+      "end": 6.997,
+      "text": "Stairwells.",
+      "beat": "threshold"
+    },
+    {
+      "start": 6.997,
+      "end": 7.966,
+      "text": "Waiting rooms.",
+      "beat": "threshold"
+    },
+    {
+      "start": 7.966,
+      "end": 10.012,
+      "text": "Places built to be passed through,",
+      "beat": "threshold"
+    },
+    {
+      "start": 10.012,
+      "end": 11.143,
+      "text": "never to stay in.",
+      "beat": "threshold"
+    },
+    {
+      "start": 11.943,
+      "end": 13.192,
+      "text": "Full of people, you",
+      "beat": "purpose"
+    },
+    {
+      "start": 13.192,
+      "end": 14.441,
+      "text": "barely notice them.",
+      "beat": "purpose"
+    },
+    {
+      "start": 14.441,
+      "end": 16.341,
+      "text": "Empty, they lose their purpose.",
+      "beat": "purpose"
+    },
+    {
+      "start": 16.341,
+      "end": 18.242,
+      "text": "And a place without its purpose",
+      "beat": "purpose"
+    },
+    {
+      "start": 18.242,
+      "end": 19.382,
+      "text": "feels unfinished.",
+      "beat": "purpose"
+    },
+    {
+      "start": 20.282,
+      "end": 22.195,
+      "text": "Your memory doesn't keep every",
+      "beat": "pattern"
+    },
+    {
+      "start": 22.195,
+      "end": 23.996,
+      "text": "corridor you've ever walked.",
+      "beat": "pattern"
+    },
+    {
+      "start": 23.996,
+      "end": 25.403,
+      "text": "It keeps the pattern.",
+      "beat": "pattern"
+    },
+    {
+      "start": 25.403,
+      "end": 26.247,
+      "text": "Pale walls.",
+      "beat": "pattern"
+    },
+    {
+      "start": 26.247,
+      "end": 27.148,
+      "text": "Quiet light.",
+      "beat": "pattern"
+    },
+    {
+      "start": 27.148,
+      "end": 28.611,
+      "text": "A door at the far end.",
+      "beat": "pattern"
+    },
+    {
+      "start": 29.511,
+      "end": 31.432,
+      "text": "So when a new place fits that",
+      "beat": "match"
+    },
+    {
+      "start": 31.432,
+      "end": 33.353,
+      "text": "pattern, your brain whispers:",
+      "beat": "match"
+    },
+    {
+      "start": 33.353,
+      "end": 34.284,
+      "text": "I know this.",
+      "beat": "match"
+    },
+    {
+      "start": 34.284,
+      "end": 35.798,
+      "text": "Even though you don't.",
+      "beat": "match"
+    },
+    {
+      "start": 35.798,
+      "end": 37.952,
+      "text": "In one study, people felt d\u00e9j\u00e0 vu",
+      "beat": "match"
+    },
+    {
+      "start": 37.952,
+      "end": 40.28,
+      "text": "inside virtual rooms, simply because",
+      "beat": "match"
+    },
+    {
+      "start": 40.28,
+      "end": 42.201,
+      "text": "the layout echoed a room they",
+      "beat": "match"
+    },
+    {
+      "start": 42.201,
+      "end": 43.249,
+      "text": "had forgotten.",
+      "beat": "match"
+    },
+    {
+      "start": 44.249,
+      "end": 44.924,
+      "text": "Familiar.",
+      "beat": "sky"
+    },
+    {
+      "start": 44.924,
+      "end": 46.691,
+      "text": "Without a memory to belong to.",
+      "beat": "sky"
+    },
+    {
+      "start": 47.791,
+      "end": 49.39,
+      "text": "Maybe you've never been here.",
+      "beat": "return"
+    },
+    {
+      "start": 49.39,
+      "end": 50.941,
+      "text": "But you've been almost here.",
+      "beat": "return"
+    },
+    {
+      "start": 50.941,
+      "end": 51.668,
+      "text": "Many times.",
+      "beat": "return"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter Display Medium,64,&H00F4F7FA,&H000000FF,&H50000000,&H64000000,0,0,0,0,100,100,1.5,0,1,2.2,1.6,2,90,90,576,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:01.59,Caption,,0,0,0,,{\fad(180,180)}You've never walked
+Dialogue: 0,0:00:01.59,0:00:02.53,Caption,,0,0,0,,{\fad(180,180)}down this hallway.
+Dialogue: 0,0:00:02.53,0:00:03.60,Caption,,0,0,0,,{\fad(180,180)}So why does some part
+Dialogue: 0,0:00:03.60,0:00:04.59,Caption,,0,0,0,,{\fad(180,180)}of you remember it?
+Dialogue: 0,0:00:05.49,0:00:06.19,Caption,,0,0,0,,{\fad(180,180)}Hallways.
+Dialogue: 0,0:00:06.19,0:00:07.00,Caption,,0,0,0,,{\fad(180,180)}Stairwells.
+Dialogue: 0,0:00:07.00,0:00:07.97,Caption,,0,0,0,,{\fad(180,180)}Waiting rooms.
+Dialogue: 0,0:00:07.97,0:00:10.01,Caption,,0,0,0,,{\fad(180,180)}Places built to be passed through,
+Dialogue: 0,0:00:10.01,0:00:11.14,Caption,,0,0,0,,{\fad(180,180)}never to stay in.
+Dialogue: 0,0:00:11.94,0:00:13.19,Caption,,0,0,0,,{\fad(180,180)}Full of people, you
+Dialogue: 0,0:00:13.19,0:00:14.44,Caption,,0,0,0,,{\fad(180,180)}barely notice them.
+Dialogue: 0,0:00:14.44,0:00:16.34,Caption,,0,0,0,,{\fad(180,180)}Empty, they lose their purpose.
+Dialogue: 0,0:00:16.34,0:00:18.24,Caption,,0,0,0,,{\fad(180,180)}And a place without its purpose
+Dialogue: 0,0:00:18.24,0:00:19.38,Caption,,0,0,0,,{\fad(180,180)}feels unfinished.
+Dialogue: 0,0:00:20.28,0:00:22.20,Caption,,0,0,0,,{\fad(180,180)}Your memory doesn't keep every
+Dialogue: 0,0:00:22.20,0:00:24.00,Caption,,0,0,0,,{\fad(180,180)}corridor you've ever walked.
+Dialogue: 0,0:00:24.00,0:00:25.40,Caption,,0,0,0,,{\fad(180,180)}It keeps the pattern.
+Dialogue: 0,0:00:25.40,0:00:26.25,Caption,,0,0,0,,{\fad(180,180)}Pale walls.
+Dialogue: 0,0:00:26.25,0:00:27.15,Caption,,0,0,0,,{\fad(180,180)}Quiet light.
+Dialogue: 0,0:00:27.15,0:00:28.61,Caption,,0,0,0,,{\fad(180,180)}A door at the far end.
+Dialogue: 0,0:00:29.51,0:00:31.43,Caption,,0,0,0,,{\fad(180,180)}So when a new place fits that
+Dialogue: 0,0:00:31.43,0:00:33.35,Caption,,0,0,0,,{\fad(180,180)}pattern, your brain whispers:
+Dialogue: 0,0:00:33.35,0:00:34.28,Caption,,0,0,0,,{\fad(180,180)}I know this.
+Dialogue: 0,0:00:34.28,0:00:35.80,Caption,,0,0,0,,{\fad(180,180)}Even though you don't.
+Dialogue: 0,0:00:35.80,0:00:37.95,Caption,,0,0,0,,{\fad(180,180)}In one study, people felt déjà vu
+Dialogue: 0,0:00:37.95,0:00:40.28,Caption,,0,0,0,,{\fad(180,180)}inside virtual rooms, simply because
+Dialogue: 0,0:00:40.28,0:00:42.20,Caption,,0,0,0,,{\fad(180,180)}the layout echoed a room they
+Dialogue: 0,0:00:42.20,0:00:43.25,Caption,,0,0,0,,{\fad(180,180)}had forgotten.
+Dialogue: 0,0:00:44.25,0:00:44.92,Caption,,0,0,0,,{\fad(180,180)}Familiar.
+Dialogue: 0,0:00:44.92,0:00:46.69,Caption,,0,0,0,,{\fad(180,180)}Without a memory to belong to.
+Dialogue: 0,0:00:47.79,0:00:49.39,Caption,,0,0,0,,{\fad(180,180)}Maybe you've never been here.
+Dialogue: 0,0:00:49.39,0:00:50.94,Caption,,0,0,0,,{\fad(180,180)}But you've been almost here.
+Dialogue: 0,0:00:50.94,0:00:51.67,Caption,,0,0,0,,{\fad(180,180)}Many times.

@@ -1,0 +1,12 @@
+{
+  "project": "p01-summer-that-never-ended",
+  "title": "The Summer That Never Ended",
+  "location": "The Halcyon Baths",
+  "format": "vertical",
+  "voiceover": "none",
+  "duration_s": 20.0,
+  "loudness_lufs": -14,
+  "outputs": [
+    "p01-summer-that-never-ended_vertical.mp4"
+  ]
+}
