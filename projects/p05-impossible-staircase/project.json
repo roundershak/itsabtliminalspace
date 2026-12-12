@@ -1,4 +1,4 @@
 {"id": "p05-impossible-staircase", "title": "The Impossible Staircase", "location": "Stairwell 1 (it is always floor 1)",
  "atmosphere": "B — Backrooms & Mystery (calm)", "content_format": "A — Short atmospheric (Blender test)", "formats": ["vertical"], "fps": 30,
- "engine": "blender", "blender": {"profile": "eevee", "loop_repeat": 3, "scale": 0.5},
+ "engine": "blender", "blender": {"profile": "eevee", "loop_repeat": 3, "scale": 1.0, "cloud_preview": {"profile": "eevee_draft", "scale": 0.4}},
  "voiceover": {"mode": "none"}, "audio": {"loudness_lufs": -14, "true_peak": -1.5}}
