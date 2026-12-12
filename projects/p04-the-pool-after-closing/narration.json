@@ -1,0 +1,8 @@
+{"title": "The Pool After Closing", "language": "en-us", "pronunciations": {},
+ "segments": [
+  {"id": "hook",   "text": "Every pool has an hour after closing.", "pause_after": 0.9},
+  {"id": "quiet",  "text": "The water stops moving. The lights hum to themselves. Nobody is coming back today.", "pause_after": 0.9},
+  {"id": "memory", "text": "If you stay long enough, you start to remember things that never happened here.", "pause_after": 0.9},
+  {"id": "door",   "text": "A corridor you never noticed. A door left open.", "pause_after": 0.8},
+  {"id": "reveal", "text": "And somewhere past it, the pool keeps going. Further than any building should allow.", "pause_after": 1.6}
+ ]}

@@ -1,0 +1,5 @@
+{"id": "p04-the-pool-after-closing", "title": "The Pool After Closing", "location": "Municipal pool, after hours (stock) → The Halcyon Baths (engine)",
+ "atmosphere": "A — Peaceful Liminal", "content_format": "B — Narrated short (hybrid: stock + engine)", "formats": ["vertical"], "fps": 30,
+ "duration": "from_voiceover", "pipeline": "hybrid",
+ "voiceover": {"mode": "kokoro", "tail": 1.5, "kokoro": {"voice": "af_heart", "speed": 0.92}},
+ "subtitles": {"burn_in_variant": true}, "audio": {"loudness_lufs": -14, "true_peak": -1.5}}

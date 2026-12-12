@@ -1,0 +1,29 @@
+{
+  "notes": "Hybrid test. Cues are keyed to EDL shot ids (event:<shot id>), so they follow the edit whatever the final durations. Procedural layers only (fast); MOSS beds can replace them later via library ids.",
+  "mode": "peaceful", "narration": "kokoro", "music": true, "loop": false,
+  "master": {"lufs": -14, "true_peak": -1.5},
+  "sounds": [
+    {"id": "p04_pool_air", "backend": "procedural", "recipe": "ventilation", "params": {"size": 1.4, "pitch": 0.85}, "seconds": 50, "variations": 2, "seed": 3, "category": "ambience"},
+    {"id": "p04_lapping", "backend": "procedural", "recipe": "water_lapping", "params": {"density": 1.3}, "seconds": 50, "variations": 2, "seed": 5, "category": "ambience"},
+    {"id": "p04_drips", "backend": "procedural", "recipe": "drips", "params": {"rate": 0.35}, "seconds": 50, "variations": 2, "seed": 9, "category": "foley"},
+    {"id": "p04_hum", "backend": "procedural", "recipe": "fluorescent", "params": {"buzz": 0.006}, "seconds": 50, "variations": 1, "seed": 2, "category": "ambience"}
+  ],
+  "tracks": {
+    "amb_main": {"room": {"name": "pool_hall", "wet": 0.35}, "fx": [{"hp": 40}]},
+    "amb_secondary": {"fx": [{"hp": 90}]},
+    "foley": {"room": {"name": "pool_hall", "wet": 0.6}},
+    "music": {"room": {"name": "void", "wet": 0.45}, "fx": [{"lp": 6500}]},
+    "transitions": {"room": {"name": "pool_hall", "wet": 0.5}}
+  },
+  "cues": [
+    {"id": "air", "track": "amb_main", "source": {"library": "p04_pool_air"}, "start": 0, "end": "event:duration", "gain_db": -6, "fade_in": 0.8, "fade_out": 2.5},
+    {"id": "water", "track": "amb_main", "source": {"library": "p04_lapping"}, "start": 0, "end": "event:s_corridor+0.6", "gain_db": -2, "fade_in": 0.5, "fade_out": 1.2, "notes": "pool water until we leave the pool for the corridor"},
+    {"id": "drips", "track": "foley", "source": {"library": "p04_drips"}, "start": "event:s_water", "end": "event:s_corridor", "gain_db": -8, "pan": 0.2},
+    {"id": "hum_corridor", "track": "amb_secondary", "source": {"library": "p04_hum"}, "start": "event:s_corridor-0.4", "end": "event:s_reveal+0.3", "gain_db": -14, "fade_in": 0.6, "fade_out": 0.8, "room": {"name": "school_corridor", "wet": 0.3}, "notes": "tiled corridor: hum + shorter, harder acoustic"},
+    {"id": "water_returns", "track": "amb_main", "source": {"library": "p04_lapping"}, "offset": 12, "start": "event:s_reveal-0.5", "end": "event:duration", "gain_db": -3, "fade_in": 1.5, "fade_out": 2.5, "room": {"name": "void", "wet": 0.5}, "notes": "the endless pool: same water, an impossible acoustic"},
+    {"id": "swell_reveal", "track": "transitions", "source": {"recipe": "wind", "params": {"pitch": 2.2, "gust": 0.08}, "seed": 4}, "start": "event:s_reveal-1.6", "duration": 3.5, "gain_db": -18, "fade_in": 1.4, "fade_out": 1.8, "fx": [{"hp": 400}]},
+    {"id": "pad", "track": "music", "source": {"music": "pad_progression", "chords": [[50, 57, 61, 64, 66], [47, 54, 61, 62, 64], [43, 50, 57, 59, 66], [45, 52, 59, 62, 64]], "motif": [[2.0, 78], [9.5, 76], [17.0, 73], [26.0, 81]]}, "start": 0, "end": "event:duration", "gain_db": -9, "fade_in": 3, "fade_out": 3},
+    {"id": "voice", "track": "dialogue", "source": {"voice": true}, "start": 0, "gain_db": 0}
+  ],
+  "ducking": [{"key": ["dialogue"], "targets": ["music", "amb_main", "amb_secondary"], "depth_db": -7}]
+}
