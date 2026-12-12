@@ -1,0 +1,13 @@
+{
+  "project": "p02-why-does-this-place-feel-familiar",
+  "title": "Why Does This Place Feel Familiar?",
+  "location": "The Threshold House",
+  "format": "vertical",
+  "voiceover": "kokoro",
+  "duration_s": 54.467,
+  "loudness_lufs": -14,
+  "outputs": [
+    "p02-why-does-this-place-feel-familiar_vertical_kokoro.mp4",
+    "p02-why-does-this-place-feel-familiar_vertical_kokoro_captioned.mp4"
+  ]
+}
