@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter Display SemiBold,52,&H00FFFFFF,&H000000FF,&H00101010,&H8C0A0A0A,0,0,0,0,100,100,1.0,0,4,14,0,2,110,110,97,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:02.34,Caption,,0,0,0,,{\fad(180,180)}The poolrooms have no exit.
+Dialogue: 0,0:00:02.34,0:00:03.74,Caption,,0,0,0,,{\fad(180,180)}I checked every door.
+Dialogue: 0,0:00:04.24,0:00:05.55,Caption,,0,0,0,,{\fad(180,180)}Every hallway leads
+Dialogue: 0,0:00:05.55,0:00:06.70,Caption,,0,0,0,,{\fad(180,180)}to another pool.
+Dialogue: 0,0:00:06.70,0:00:07.56,Caption,,0,0,0,,{\fad(180,180)}Same tiles.
+Dialogue: 0,0:00:07.56,0:00:08.70,Caption,,0,0,0,,{\fad(180,180)}Same warm water.
+Dialogue: 0,0:00:08.70,0:00:10.76,Caption,,0,0,0,,{\fad(180,180)}Same light, coming from nowhere.
+Dialogue: 0,0:00:11.26,0:00:11.99,Caption,,0,0,0,,{\fad(180,180)}No clocks.
+Dialogue: 0,0:00:11.99,0:00:12.71,Caption,,0,0,0,,{\fad(180,180)}No people.
+Dialogue: 0,0:00:12.71,0:00:14.36,Caption,,0,0,0,,{\fad(180,180)}Just the water, moving, like
+Dialogue: 0,0:00:14.36,0:00:15.65,Caption,,0,0,0,,{\fad(180,180)}someone just got out.
+Dialogue: 0,0:00:16.15,0:00:17.20,Caption,,0,0,0,,{\fad(180,180)}I stopped counting
+Dialogue: 0,0:00:17.20,0:00:18.25,Caption,,0,0,0,,{\fad(180,180)}after forty pools.
+Dialogue: 0,0:00:18.84,0:00:19.77,Caption,,0,0,0,,{\fad(180,180)}Then I saw it.
+Dialogue: 0,0:00:19.77,0:00:21.46,Caption,,0,0,0,,{\fad(180,180)}A green sign, glowing, at the
+Dialogue: 0,0:00:21.46,0:00:22.85,Caption,,0,0,0,,{\fad(180,180)}bottom of the deep end.
+Dialogue: 0,0:00:23.45,0:00:24.40,Caption,,0,0,0,,{\fad(180,180)}There is an exit.
+Dialogue: 0,0:00:24.40,0:00:25.54,Caption,,0,0,0,,{\fad(180,180)}You just have to stop
+Dialogue: 0,0:00:25.54,0:00:26.63,Caption,,0,0,0,,{\fad(180,180)}holding your breath.

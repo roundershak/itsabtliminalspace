@@ -1,0 +1,9 @@
+{"title": "The Poolrooms Have No Exit", "language": "en-us", "pronunciations": {},
+ "segments": [
+  {"id": "hook",   "text": "The poolrooms have no exit. I checked every door.", "pause_after": 0.5},
+  {"id": "repeat", "text": "Every hallway leads to another pool. Same tiles. Same warm water. Same light, coming from nowhere.", "pause_after": 0.5},
+  {"id": "sound",  "text": "No clocks. No people. Just the water, moving, like someone just got out.", "pause_after": 0.5},
+  {"id": "count",  "text": "I stopped counting after forty pools.", "pause_after": 0.6},
+  {"id": "sign",   "text": "Then I saw it. A green sign, glowing, at the bottom of the deep end.", "pause_after": 0.6},
+  {"id": "twist",  "text": "There is an exit. You just have to stop holding your breath.", "pause_after": 1.0}
+ ]}

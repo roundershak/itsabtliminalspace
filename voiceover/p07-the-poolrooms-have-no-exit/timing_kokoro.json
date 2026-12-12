@@ -1,0 +1,168 @@
+{
+  "project": "p07-the-poolrooms-have-no-exit",
+  "mode": "kokoro",
+  "method": "kokoro:af_heart@0.95",
+  "audio": "voiceover/p07-the-poolrooms-have-no-exit/kokoro/af_heart_0.95.wav",
+  "voice_duration": 27.627,
+  "duration": 28.627,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "The poolrooms have no exit. I checked every door.",
+      "start": 0.6,
+      "speech_end": 3.739,
+      "end": 4.239
+    },
+    {
+      "id": "repeat",
+      "text": "Every hallway leads to another pool. Same tiles. Same warm water. Same light, coming from nowhere.",
+      "start": 4.239,
+      "speech_end": 10.763,
+      "end": 11.263
+    },
+    {
+      "id": "sound",
+      "text": "No clocks. No people. Just the water, moving, like someone just got out.",
+      "start": 11.263,
+      "speech_end": 15.654,
+      "end": 16.154
+    },
+    {
+      "id": "count",
+      "text": "I stopped counting after forty pools.",
+      "start": 16.154,
+      "speech_end": 18.245,
+      "end": 18.845
+    },
+    {
+      "id": "sign",
+      "text": "Then I saw it. A green sign, glowing, at the bottom of the deep end.",
+      "start": 18.845,
+      "speech_end": 22.848,
+      "end": 23.448
+    },
+    {
+      "id": "twist",
+      "text": "There is an exit. You just have to stop holding your breath.",
+      "start": 23.448,
+      "speech_end": 26.627,
+      "end": 28.627
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.6,
+      "end": 2.338,
+      "text": "The poolrooms have no exit.",
+      "beat": "hook"
+    },
+    {
+      "start": 2.338,
+      "end": 3.739,
+      "text": "I checked every door.",
+      "beat": "hook"
+    },
+    {
+      "start": 4.239,
+      "end": 5.555,
+      "text": "Every hallway leads",
+      "beat": "repeat"
+    },
+    {
+      "start": 5.555,
+      "end": 6.7,
+      "text": "to another pool.",
+      "beat": "repeat"
+    },
+    {
+      "start": 6.7,
+      "end": 7.558,
+      "text": "Same tiles.",
+      "beat": "repeat"
+    },
+    {
+      "start": 7.558,
+      "end": 8.703,
+      "text": "Same warm water.",
+      "beat": "repeat"
+    },
+    {
+      "start": 8.703,
+      "end": 10.763,
+      "text": "Same light, coming from nowhere.",
+      "beat": "repeat"
+    },
+    {
+      "start": 11.263,
+      "end": 11.986,
+      "text": "No clocks.",
+      "beat": "sound"
+    },
+    {
+      "start": 11.986,
+      "end": 12.709,
+      "text": "No people.",
+      "beat": "sound"
+    },
+    {
+      "start": 12.709,
+      "end": 14.363,
+      "text": "Just the water, moving, like",
+      "beat": "sound"
+    },
+    {
+      "start": 14.363,
+      "end": 15.654,
+      "text": "someone just got out.",
+      "beat": "sound"
+    },
+    {
+      "start": 16.154,
+      "end": 17.2,
+      "text": "I stopped counting",
+      "beat": "count"
+    },
+    {
+      "start": 17.2,
+      "end": 18.245,
+      "text": "after forty pools.",
+      "beat": "count"
+    },
+    {
+      "start": 18.845,
+      "end": 19.769,
+      "text": "Then I saw it.",
+      "beat": "sign"
+    },
+    {
+      "start": 19.769,
+      "end": 21.462,
+      "text": "A green sign, glowing, at the",
+      "beat": "sign"
+    },
+    {
+      "start": 21.462,
+      "end": 22.848,
+      "text": "bottom of the deep end.",
+      "beat": "sign"
+    },
+    {
+      "start": 23.448,
+      "end": 24.402,
+      "text": "There is an exit.",
+      "beat": "twist"
+    },
+    {
+      "start": 24.402,
+      "end": 25.537,
+      "text": "You just have to stop",
+      "beat": "twist"
+    },
+    {
+      "start": 25.537,
+      "end": 26.627,
+      "text": "holding your breath.",
+      "beat": "twist"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{"format": "vertical", "fps": 30, "mode": "backrooms",
+ "shots": [
+  {"id": "s_hook",  "beat": "hook",   "asset": "file:build/p07-the-poolrooms-have-no-exit/shot_hook.mp4",  "in": 0.0, "dur": 4, "look": "poolrooms", "grade": {"black": 0.03, "white": 0.82}, "move": {"type": "static"}},
+  {"id": "s_glide", "beat": "repeat", "share": 0.55, "asset": "file:build/p07-the-poolrooms-have-no-exit/shot_glide.mp4", "in": 0.4, "dur": 3, "look": "poolrooms", "grade": {"black": 0.03, "white": 0.82}, "move": {"type": "static"}},
+  {"id": "s_tiles", "beat": "repeat", "share": 0.45, "asset": "local:mixkit.co_mixkit-4641-1080", "in": 6.0, "dur": 3, "look": "poolrooms", "grade": {"black": 0.02, "white": 0.6, "gamma": 0.74, "saturation": 0.9}, "move": {"type": "drift", "amount": 0.03, "dir": [1, 0]}, "frame_x": 0.5},
+  {"id": "s_water", "beat": "sound",  "share": 0.4,  "asset": "local:mixkit.co_mixkit-40109-1080", "in": 9.0, "dur": 2, "look": "poolrooms", "grade": {"black": 0.02, "white": 0.75, "gamma": 0.8}, "move": {"type": "push", "amount": 0.05}, "frame_x": 0.4},
+  {"id": "s_still", "beat": "sound",  "share": 0.6,  "asset": "file:build/p07-the-poolrooms-have-no-exit/shot_still.mp4", "in": 0.5, "dur": 3, "look": "poolrooms", "grade": {"black": 0.03, "white": 0.82}, "move": {"type": "static"}},
+  {"id": "s_count", "beat": "count",  "asset": "file:build/p07-the-poolrooms-have-no-exit/shot_count.mp4", "in": 1.0, "dur": 3, "look": "poolrooms", "grade": {"black": 0.03, "white": 0.82}, "move": {"type": "static"}},
+  {"id": "s_sign",  "beat": "sign",   "asset": "file:build/p07-the-poolrooms-have-no-exit/shot_sign.mp4",  "in": 0.6, "dur": 4, "look": "poolrooms", "grade": {"black": 0.03, "white": 0.84}, "move": {"type": "static"}, "transition": {"type": "dip", "dur": 0.5}},
+  {"id": "s_twist", "beat": "twist",  "asset": "file:build/p07-the-poolrooms-have-no-exit/shot_twist.mp4", "in": 1.0, "dur": 5, "look": "poolrooms", "grade": {"black": 0.03, "white": 0.84}, "move": {"type": "static"}, "transition": {"type": "dissolve", "dur": 0.6}},
+  {"id": "s_end",   "asset": "file:build/p07-the-poolrooms-have-no-exit/endcard.mp4", "in": 0.0, "dur": 0.9, "move": {"type": "static"}, "grade": {"black": 0.0, "white": 0.9, "gamma": 1.0, "saturation": 1.0}, "transition": {"type": "cut"}}
+ ],
+ "transition": {"type": "dissolve", "dur": 0.4},
+ "finish": {"grain": 0.035, "vignette": 0.3, "halation": 0.08}}

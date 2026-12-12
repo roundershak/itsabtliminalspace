@@ -1,0 +1,6 @@
+{"id": "p07-the-poolrooms-have-no-exit", "title": "The Poolrooms Have No Exit", "location": "The Poolrooms at night (variant of The Halcyon Baths)",
+ "atmosphere": "B — Liminal horror / atmospheric mystery", "content_format": "B — Narrated short (hybrid: engine shots + licensed stock)", "formats": ["vertical"], "fps": 30,
+ "pipeline": "hybrid", "duration": "from_voiceover",
+ "voiceover": {"mode": "kokoro", "tail": 1.0, "kokoro": {"voice": "af_heart", "speed": 0.95}},
+ "subtitles": {"burn_in_variant": true, "style": "boxed"}, "audio": {"loudness_lufs": -14, "true_peak": -1.5},
+ "audience": "US", "language": "en-US"}
