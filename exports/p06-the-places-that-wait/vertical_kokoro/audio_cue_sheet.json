@@ -1,0 +1,351 @@
+{
+ "notes": "Each location keeps its own acoustic; cues follow the shot cuts (event:<shot id>). Procedural sources only.",
+ "mode": "backrooms",
+ "narration": "kokoro",
+ "music": true,
+ "loop": false,
+ "master": {
+  "lufs": -14,
+  "true_peak": -1.5
+ },
+ "sounds": [
+  {
+   "id": "p06_hum",
+   "backend": "procedural",
+   "recipe": "fluorescent",
+   "params": {
+    "buzz": 0.008,
+    "instability": 0.25
+   },
+   "seconds": 12,
+   "variations": 1,
+   "seed": 3,
+   "category": "ambience"
+  },
+  {
+   "id": "p06_lapping",
+   "backend": "procedural",
+   "recipe": "water_lapping",
+   "params": {
+    "density": 1.4
+   },
+   "seconds": 16,
+   "variations": 2,
+   "seed": 5,
+   "category": "ambience"
+  },
+  {
+   "id": "p06_drips",
+   "backend": "procedural",
+   "recipe": "drips",
+   "params": {
+    "rate": 0.5
+   },
+   "seconds": 12,
+   "variations": 2,
+   "seed": 9,
+   "category": "foley"
+  },
+  {
+   "id": "p06_hotel_tone",
+   "backend": "procedural",
+   "recipe": "room_tone",
+   "params": {
+    "lo": 60,
+    "hi": 400
+   },
+   "seconds": 10,
+   "variations": 1,
+   "seed": 11,
+   "category": "ambience"
+  },
+  {
+   "id": "p06_vent",
+   "backend": "procedural",
+   "recipe": "ventilation",
+   "params": {
+    "size": 1.6,
+    "pitch": 0.8
+   },
+   "seconds": 60,
+   "variations": 1,
+   "seed": 13,
+   "category": "ambience"
+  },
+  {
+   "id": "p06_steps",
+   "backend": "procedural",
+   "recipe": "footsteps",
+   "params": {
+    "surface": "tile",
+    "rate": 1.6
+   },
+   "seconds": 5,
+   "variations": 2,
+   "seed": 15,
+   "category": "foley"
+  }
+ ],
+ "tracks": {
+  "amb_main": {
+   "fx": [
+    {
+     "hp": 35
+    }
+   ]
+  },
+  "amb_secondary": {
+   "fx": [
+    {
+     "hp": 70
+    }
+   ]
+  },
+  "foley": {},
+  "music": {
+   "room": {
+    "name": "void",
+    "wet": 0.5
+   },
+   "fx": [
+    {
+     "lp": 5000
+    }
+   ]
+  },
+  "transitions": {
+   "room": {
+    "name": "endless_corridor",
+    "wet": 0.5
+   }
+  }
+ },
+ "ducking": [
+  {
+   "key": [
+    "dialogue"
+   ],
+   "targets": [
+    "music",
+    "amb_main",
+    "amb_secondary"
+   ],
+   "depth_db": -7
+  }
+ ],
+ "duration": 27.933,
+ "cues": [
+  {
+   "id": "vent_bed",
+   "track": "amb_main",
+   "source": {
+    "library": "p06_vent"
+   },
+   "start": 0,
+   "end": "event:duration",
+   "gain_db": -12,
+   "fade_in": 0.5,
+   "fade_out": 2.0,
+   "start_s": 0.0,
+   "end_s": 27.933,
+   "duration_s": 27.933
+  },
+  {
+   "id": "office_hum",
+   "track": "amb_secondary",
+   "source": {
+    "library": "p06_hum"
+   },
+   "start": 0,
+   "end": "event:s_pool+0.3",
+   "loop": true,
+   "gain_db": -10,
+   "fade_out": 0.6,
+   "room": {
+    "name": "office_corridor",
+    "wet": 0.25
+   },
+   "start_s": 0.0,
+   "end_s": 5.696,
+   "duration_s": 5.696
+  },
+  {
+   "id": "pool_water",
+   "track": "amb_main",
+   "source": {
+    "library": "p06_lapping"
+   },
+   "start": "event:s_pool-0.3",
+   "end": "event:s_hotel+0.3",
+   "loop": true,
+   "gain_db": -4,
+   "fade_in": 0.6,
+   "fade_out": 0.6,
+   "room": {
+    "name": "pool_hall",
+    "wet": 0.45
+   },
+   "start_s": 5.096,
+   "end_s": 11.067,
+   "duration_s": 5.971
+  },
+  {
+   "id": "pool_drips",
+   "track": "foley",
+   "source": {
+    "library": "p06_drips"
+   },
+   "start": "event:s_water",
+   "end": "event:s_hotel",
+   "gain_db": -10,
+   "pan": 0.25,
+   "room": {
+    "name": "pool_hall",
+    "wet": 0.6
+   },
+   "start_s": 7.813,
+   "end_s": 10.767,
+   "duration_s": 2.954
+  },
+  {
+   "id": "hotel_hush",
+   "track": "amb_secondary",
+   "source": {
+    "library": "p06_hotel_tone"
+   },
+   "start": "event:s_hotel-0.3",
+   "end": "event:s_waiting+0.3",
+   "loop": true,
+   "gain_db": -6,
+   "fade_in": 0.5,
+   "fade_out": 0.5,
+   "room": {
+    "name": "hotel_corridor",
+    "wet": 0.2
+   },
+   "start_s": 10.467,
+   "end_s": 15.379,
+   "duration_s": 4.912
+  },
+  {
+   "id": "waiting_hum",
+   "track": "amb_secondary",
+   "source": {
+    "library": "p06_hum"
+   },
+   "offset": 3,
+   "start": "event:s_waiting-0.3",
+   "end": "event:s_stairs+0.3",
+   "loop": true,
+   "gain_db": -16,
+   "fade_in": 0.5,
+   "fade_out": 0.5,
+   "room": {
+    "name": "waiting_room",
+    "wet": 0.2
+   },
+   "start_s": 14.779,
+   "end_s": 18.656,
+   "duration_s": 3.877
+  },
+  {
+   "id": "stairs_steps",
+   "track": "foley",
+   "source": {
+    "library": "p06_steps"
+   },
+   "start": "event:s_stairs+0.6",
+   "duration": 3.0,
+   "gain_db": -19,
+   "pan": 0.3,
+   "fade_in": 0.5,
+   "fade_out": 0.8,
+   "room": {
+    "name": "stairwell",
+    "wet": 0.9
+   },
+   "notes": "someone one floor above",
+   "start_s": 18.956,
+   "end_s": 21.956,
+   "duration_s": 3.0
+  },
+  {
+   "id": "end_water",
+   "track": "amb_main",
+   "source": {
+    "library": "p06_lapping"
+   },
+   "offset": 6,
+   "start": "event:s_end-0.6",
+   "end": "event:duration",
+   "loop": true,
+   "gain_db": -6,
+   "fade_in": 1.0,
+   "fade_out": 2.0,
+   "room": {
+    "name": "void",
+    "wet": 0.5
+   },
+   "start_s": 22.149,
+   "end_s": 27.933,
+   "duration_s": 5.784
+  },
+  {
+   "id": "drone",
+   "track": "music",
+   "source": {
+    "music": "drone",
+    "freqs": [
+     41.2,
+     61.7,
+     82.4
+    ]
+   },
+   "start": 0,
+   "end": "event:duration",
+   "gain_db": -11,
+   "fade_in": 2.0,
+   "fade_out": 2.5,
+   "start_s": 0.0,
+   "end_s": 27.933,
+   "duration_s": 27.933
+  },
+  {
+   "id": "swell_stairs",
+   "track": "transitions",
+   "source": {
+    "recipe": "wind",
+    "params": {
+     "pitch": 2.0,
+     "gust": 0.1
+    },
+    "seed": 4
+   },
+   "start": "event:s_stairs-1.2",
+   "duration": 2.6,
+   "gain_db": -20,
+   "fade_in": 1.0,
+   "fade_out": 1.2,
+   "fx": [
+    {
+     "hp": 400
+    }
+   ],
+   "start_s": 17.156,
+   "end_s": 19.756,
+   "duration_s": 2.6
+  },
+  {
+   "id": "voice",
+   "track": "dialogue",
+   "source": {
+    "voice": true
+   },
+   "start": 0,
+   "gain_db": 0,
+   "start_s": 0.0,
+   "end_s": 27.933,
+   "duration_s": 27.933
+  }
+ ]
+}
