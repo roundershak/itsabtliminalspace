@@ -15,3 +15,7 @@ audio/models/moss-tts-src/
 audio/generated/
 audio/mixes/
 audio/library/
+assets/stock/files/
+assets/stock/inbox/*.mp4
+assets/stock/inbox/*.mov
+assets/stock/inbox/*.webm
