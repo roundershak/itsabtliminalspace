@@ -102,6 +102,15 @@ def grade_params(stats, mode, over):
     tg = {**TARGETS['global'], **TARGETS[mode]}
     mid = lambda k: sum(tg[k]) / 2
     t_p5 = over.get('black', min(max(stats['p5'], tg['black_point_p5'][0]), mid('black_point_p5')))
+    if 'black' in over:  # a look asks for real blacks: allow a stronger levels move
+        lo, hi = stats['p5'], max(stats['p95'], stats['p5'] + .05)
+        t_p95 = over.get('white', .8)
+        gain = float(np.clip((t_p95 - t_p5) / (hi - lo), .7, 3.2)); offset = t_p5 - lo * gain
+        luma_after = stats['luma'] * gain + offset
+        return {'gain': gain, 'offset': float(offset), 'gamma': float(over.get('gamma', 1.0)), 'sat': float(over.get('saturation', 1.0)),
+                'warm': float(over.get('warm', 0.0)), 'tint_shadows': over.get('tint_shadows', [0, 0, 0]),
+                'tint_highlights': over.get('tint_highlights', [0, 0, 0]), 'contrast': float(over.get('contrast', 0.0)),
+                'clarity': float(over.get('clarity', 0.0)), 'luma_after_levels': float(luma_after)}
     t_p95 = over.get('white', min(max(stats['p95'], .55), tg['white_point_p95'][1] - .08))
     lo, hi = stats['p5'], max(stats['p95'], stats['p5'] + .05)
     gain = np.clip((t_p95 - t_p5) / (hi - lo), .7, 1.6); offset = t_p5 - lo * gain
@@ -111,7 +120,8 @@ def grade_params(stats, mode, over):
     sat = over.get('saturation', float(np.clip(mid('saturation_mean') / max(stats['sat'], .05), .6, 1.25)))
     warm = over.get('warm', float(np.clip((mid('warm_minus_cool') - stats['warm']) * .5, -.06, .06)))
     return {'gain': float(gain), 'offset': float(offset), 'gamma': float(gamma), 'sat': sat, 'warm': warm,
-            'tint_shadows': over.get('tint_shadows', [0, 0, 0]), 'tint_highlights': over.get('tint_highlights', [0, 0, 0])}
+            'tint_shadows': over.get('tint_shadows', [0, 0, 0]), 'tint_highlights': over.get('tint_highlights', [0, 0, 0]),
+            'contrast': float(over.get('contrast', 0.0)), 'clarity': float(over.get('clarity', 0.0))}
 
 
 def apply_grade(img, g):
@@ -122,6 +132,13 @@ def apply_grade(img, g):
     x[..., 0] += g['warm'] * .5; x[..., 2] -= g['warm'] * .5
     sh = (1 - l) ** 2; hl = l ** 2
     x += sh * np.array(g['tint_shadows'], np.float32) + hl * np.array(g['tint_highlights'], np.float32)
+    if g.get('clarity', 0) > 0:  # local contrast: boost luma detail against a large-radius blur
+        lum = (.2126 * x[..., 0] + .7152 * x[..., 1] + .0722 * x[..., 2]).astype(np.float32)
+        small = cv2.resize(lum, (lum.shape[1] // 4, lum.shape[0] // 4), interpolation=cv2.INTER_AREA)
+        blur = cv2.resize(cv2.GaussianBlur(small, (0, 0), 6), (lum.shape[1], lum.shape[0]), interpolation=cv2.INTER_LINEAR)
+        x = x + ((lum - blur) * g['clarity'])[..., None]
+    if g.get('contrast', 0) > 0:  # gentle S-curve around mid-grey
+        c = g['contrast']; x = np.clip(x, 0, 1); x = x + c * (x - .5) * (1 - np.abs(2 * x - 1))
     return np.clip(x, 0, 1)
 
 
@@ -168,8 +185,9 @@ def render(edl_path, out, preview=False):
         mv = sh.get('move', {'type': 'drift', 'amount': .04})
         headroom = 1.0 + max(mv.get('amount', .04), .03) * 1.6 + (.0 if mv.get('type') == 'static' else .04)
         frames = decode(asset_path(sh['asset']), sh.get('in', 0), n_total / fps, W, H, fps, headroom, sh.get('speed', 1.0))
-        g = grade_params(measure(frames), mode, sh.get('grade', {}))
-        log.append({'shot': si, 'asset': sh['asset'], 'in': sh.get('in', 0), 'dur': sh['dur'], 'move': mv, 'grade': {k: (round(v, 3) if isinstance(v, float) else v) for k, v in g.items()}})
+        from edit.looks import resolve as resolve_look
+        g = grade_params(measure(frames), mode, resolve_look(sh))
+        log.append({'shot': si, 'look': sh.get('look'), 'asset': sh['asset'], 'in': sh.get('in', 0), 'dur': sh['dur'], 'move': mv, 'grade': {k: (round(v, 3) if isinstance(v, float) else v) for k, v in g.items()}})
         out_frames = []
         for k in range(n_total):
             img = move_frame(frames[k], k / max(n_total - 1, 1), W, H, mv, sh.get('frame_x', .5))
