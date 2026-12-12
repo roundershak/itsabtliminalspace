@@ -46,14 +46,15 @@ def decode(path, t_in, dur, W, H, fps, headroom, speed=1.0):
     """Frames covering (W,H)*headroom, centre-cropped later by the move. Returns uint8 array generator size."""
     src_dur = dur * speed
     cw, ch = int(W * headroom) // 2 * 2, int(H * headroom) // 2 * 2
-    vf = f"setpts=PTS/{speed},fps={fps},scale={cw}:{ch}:force_original_aspect_ratio=increase:flags=lanczos,format=rgb24"
-    cmd = ['ffmpeg', '-v', 'error', '-ss', f'{t_in:.3f}', '-t', f'{src_dur:.3f}', '-i', str(path), '-an', '-vf', vf, '-f', 'rawvideo', '-']
-    raw = subprocess.run(cmd, capture_output=True, check=True).stdout
     probe = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', str(path)],
                            capture_output=True, text=True).stdout.strip().split(',')
     sw, sh = int(probe[0]), int(probe[1])
-    s = max(cw / sw, ch / sh); fw, fh = round(sw * s), round(sh * s)
-    fw += fw % 2; fh += fh % 2
+    s = max(cw / sw, ch / sh)
+    fw, fh = max(cw, int(round(sw * s)) // 2 * 2), max(ch, int(round(sh * s)) // 2 * 2)
+    # scale to the exact size we compute (never let ffmpeg pick its own rounding: a 1 px width mismatch shears the image)
+    vf = f"setpts=PTS/{speed},fps={fps},scale={fw}:{fh}:flags=lanczos,format=rgb24"
+    cmd = ['ffmpeg', '-v', 'error', '-ss', f'{t_in:.3f}', '-t', f'{src_dur:.3f}', '-i', str(path), '-an', '-vf', vf, '-f', 'rawvideo', '-']
+    raw = subprocess.run(cmd, capture_output=True, check=True).stdout
     n = len(raw) // (fw * fh * 3)
     frames = np.frombuffer(raw, np.uint8)[: n * fw * fh * 3].reshape(n, fh, fw, 3)
     need = round(dur * fps)
