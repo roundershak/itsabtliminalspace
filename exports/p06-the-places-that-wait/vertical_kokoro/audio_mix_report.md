@@ -1,5 +1,5 @@
 # Audio mix report — p06-the-places-that-wait [vertical_kokoro]
-Generated 2026-12-12 12:38 · duration 27.933 s · linear · mode backrooms · narration kokoro · music on
+Generated 2026-12-12 12:49 · duration 27.933 s · linear · mode backrooms · narration kokoro · music on
 
 ## Automated QC
 | Metric | Value |
