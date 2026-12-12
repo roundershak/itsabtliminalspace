@@ -37,6 +37,9 @@ def tag(fmt, vo):
 
 def events_for(pid, fmt, vo):
     p = ROOT / 'build' / pid / f'events_{tag(fmt, vo)}.json'
+    if not p.exists() and project_cfg(pid).get('engine') == 'blender':  # optional Blender engine
+        import lw
+        lw.step_events(pid, fmt, vo)
     if not p.exists():
         args = ['node', str(ROOT / 'engine' / 'render.mjs'), '--scene', f'projects/{pid}/scene.js', '--format', fmt, '--events', str(p), '--events-only', '1']
         tp = ROOT / 'voiceover' / pid / f'timing_{vo}.json'

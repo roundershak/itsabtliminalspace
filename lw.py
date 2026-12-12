@@ -75,8 +75,25 @@ def step_voiceover(pid, mode, voice=None, speed=None):
     return timing_path(pid, mode)
 
 
+def blender_cfg(pid):
+    c = cfg_of(pid)
+    return c.get('blender', {}) if c.get('engine') == 'blender' else None
+
+
 def step_events(pid, fmt, mode):
     out = BUILD / pid / f'events_{tag(fmt, mode)}.json'
+    if blender_cfg(pid) is not None:  # optional Blender engine (projects with "engine": "blender")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        args = [sys.executable, '-m', 'engine.blender.render', '--scene', f'projects/{pid}/scene_blender.py', '--format', fmt, '--events', out, '--events-only']
+        tp = timing_path(pid, mode)
+        if tp:
+            args += ['--timeline', tp]
+        run(args, cwd=ROOT)
+        rep = int(blender_cfg(pid).get('loop_repeat', 1))
+        if rep > 1:
+            ev = json.loads(out.read_text()); ev['duration'] *= rep; ev['events']['duration'] = ev['duration']
+            ev['events'].update({f'loop{k}': round(k * ev['duration'] / rep, 3) for k in range(rep)}); out.write_text(json.dumps(ev, indent=1))
+        return out
     out.parent.mkdir(parents=True, exist_ok=True)
     args = ['node', ROOT / 'engine' / 'render.mjs', '--scene', f'projects/{pid}/scene.js', '--format', fmt, '--events', out, '--events-only', '1']
     tp = timing_path(pid, mode)
@@ -91,6 +108,18 @@ def step_render(pid, fmt, mode, preview=False, jobs=1, parallel=None):
     (SwiftShader uses ~1.5 cores each) and the segments are concatenated losslessly."""
     out = BUILD / pid / f'video_{tag(fmt, mode)}{"_preview" if preview else ""}.mp4'
     out.parent.mkdir(parents=True, exist_ok=True)
+    bc = blender_cfg(pid)
+    if bc is not None:  # optional Blender engine: segmented, resumable, encoded with the same x264 settings
+        once = out.with_name(out.stem + '_once.mp4') if int(bc.get('loop_repeat', 1)) > 1 else out
+        args = [sys.executable, '-m', 'engine.blender.render', '--scene', f'projects/{pid}/scene_blender.py', '--format', fmt, '--out', once,
+                '--profile', bc.get('profile', 'eevee'), '--scale', str(.5 if preview else bc.get('scale', 1.0)), '--segments', str(max(jobs, bc.get('segments', 4)))]
+        tp = timing_path(pid, mode)
+        if tp:
+            args += ['--timeline', tp]
+        run(args, cwd=ROOT)
+        if once != out:  # seamless loop rendered once, repeated losslessly
+            run(['ffmpeg', '-y', '-v', 'error', '-stream_loop', str(int(bc['loop_repeat']) - 1), '-i', once, '-c', 'copy', '-movflags', '+faststart', out])
+        return out
     base = ['node', ROOT / 'engine' / 'render.mjs', '--scene', f'projects/{pid}/scene.js', '--format', fmt]
     tp = timing_path(pid, mode)
     if tp:
