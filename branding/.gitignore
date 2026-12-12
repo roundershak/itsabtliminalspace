@@ -1,0 +1,3 @@
+# candidate frames pulled from P06 for selection; only the chosen source plate is tracked
+source_frames/*.png
+!source_frames/p06_frame_300.png
