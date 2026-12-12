@@ -32,7 +32,7 @@ UA = 'LiminalWorldsStockFetcher/0.1 (Commons API client; polite, single-threaded
 # licence policy: what may enter a monetised edit
 POLICY = {
     'CC0': (True, False), 'Public domain': (True, False), 'PD': (True, False), 'Pexels License': (True, False),
-    'Pixabay Content License': (True, False), 'CC BY': (True, False), 'CC BY-SA': (True, True),
+    'Pixabay Content License': (True, False), 'Coverr License': (True, False), 'CC BY': (True, False), 'CC BY-SA': (True, True),
 }
 
 
