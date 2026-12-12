@@ -44,7 +44,18 @@ def main(pid, vo='none', preview=False):
         subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(video), '-i', str(od / 'final_mix.wav'), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', str(B / 'preview_with_audio.mp4')], check=True)
         out = B / 'preview_with_audio.mp4'
     else:
-        out = studio.cmd_export(pid, fmt, vo) / 'final_video.mp4'
+        bundle = studio.cmd_export(pid, fmt, vo); out = bundle / 'final_video.mp4'
+        if vo != 'none':  # captions: separate SRT/ASS + a burned-in variant (picture re-encoded once, nothing re-rendered)
+            import shutil
+            sub = ROOT / 'subtitles' / pid
+            for f in (f'{pid}_{vo}.srt', f'{pid}_{vo}_{fmt}.ass'):
+                if (sub / f).exists():
+                    shutil.copy(sub / f, bundle / f)
+            ass = sub / f'{pid}_{vo}_{fmt}.ass'
+            if ass.exists():
+                subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(out), '-vf', f'ass={ass}:fontsdir=/usr/share/fonts', '-c:v', 'libx264',
+                                '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart',
+                                str(bundle / 'final_video_captioned.mp4')], check=True)
     T['mux_s'] = round(time.time() - t3, 1); T['total_machine_s'] = round(time.time() - t0, 1)
     (B / 'production_time.json').write_text(json.dumps(T, indent=1))
     print('production time:', T, '->', out)

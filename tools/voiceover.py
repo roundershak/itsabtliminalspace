@@ -116,7 +116,8 @@ def fmt_ass(t):
     return f'{int(h)}:{int(m):02d}:{s:05.2f}'
 
 
-def write_subtitles(caps, out_dir: Path, stem: str, width=1080, height=1920):
+def write_subtitles(caps, out_dir: Path, stem: str, width=1080, height=1920, style='outline'):
+    """style: 'outline' (default, original look) or 'boxed' (translucent dark box: readable over bright and dark shots)."""
     out_dir.mkdir(parents=True, exist_ok=True)
     srt = []
     for i, c in enumerate(caps, 1):
@@ -125,6 +126,9 @@ def write_subtitles(caps, out_dir: Path, stem: str, width=1080, height=1920):
     vertical = height > width
     fs = 64 if vertical else 52
     margin_v = int(height * (0.30 if vertical else 0.09))
+    style_line = (f"Style: Caption,Inter Display Medium,{fs},&H00F4F7FA,&H000000FF,&H50000000,&H64000000,0,0,0,0,100,100,1.5,0,1,2.2,1.6,2,90,90,{margin_v},1"
+                  if style != 'boxed' else
+                  f"Style: Caption,Inter Display SemiBold,{fs},&H00FFFFFF,&H000000FF,&H00101010,&H8C0A0A0A,0,0,0,0,100,100,1.0,0,4,14,0,2,110,110,{margin_v},1")
     ass = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {width}
@@ -133,7 +137,7 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Caption,Inter Display Medium,{fs},&H00F4F7FA,&H000000FF,&H50000000,&H64000000,0,0,0,0,100,100,1.5,0,1,2.2,1.6,2,90,90,{margin_v},1
+{style_line}
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -277,7 +281,7 @@ def run(project: str, mode: str, voice=None, speed=None, tail=None):
     (tdir / f'timing_{mode}.json').write_text(json.dumps(timing, indent=2))
     sub_dir = ROOT / 'subtitles' / project
     for w, h in ((1080, 1920), (1920, 1080)):
-        write_subtitles(caps, sub_dir, f'{project}_{mode}', w, h)
+        write_subtitles(caps, sub_dir, f'{project}_{mode}', w, h, cfg.get('subtitles', {}).get('style', 'outline'))
     print(json.dumps({k: timing[k] for k in ('mode', 'method', 'audio', 'duration')}, indent=1))
     for b in segs:
         print(f"  {b['id']:<10} {b['start']:6.2f} – {b['end']:6.2f}  {b['text'][:60]}")
