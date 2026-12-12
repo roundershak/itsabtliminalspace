@@ -1,0 +1,42 @@
+{
+ "local:mixkit.co_mixkit-4641-1080": {
+  "source": "local",
+  "source_id": "mixkit.co_mixkit-4641-1080",
+  "title": "mixkit-4641-1080.mp4",
+  "page_url": "https://mixkit.co/free-stock-video/indoor-pool-with-a-great-view-4641/",
+  "download_url": "file:///tmp/claude-0/s/526769895113/scratchpad/mixkit_dl/mixkit-4641-1080.mp4",
+  "license": "Mixkit Stock Video Free License",
+  "author": "",
+  "description": "Empty indoor pool, symmetrical, ceiling lights reflected, no people",
+  "file": "assets/stock/files/local/mixkit-4641-1080.mp4",
+  "commercial_ok": true,
+  "share_alike": false,
+  "category": "pools",
+  "attribution": "mixkit-4641-1080.mp4 by mixkit.co (Mixkit Stock Video Free License) https://mixkit.co/free-stock-video/indoor-pool-with-a-great-view-4641/",
+  "duration": 16.04,
+  "width": 1920,
+  "height": 1080,
+  "fps": 25.0,
+  "orientation": "horizontal"
+ },
+ "local:mixkit.co_mixkit-40109-1080": {
+  "source": "local",
+  "source_id": "mixkit.co_mixkit-40109-1080",
+  "title": "mixkit-40109-1080.mp4",
+  "page_url": "https://mixkit.co/free-stock-video/water-texture-of-a-swimming-pool-waving-40109/",
+  "download_url": "file:///tmp/claude-0/s/526769895113/scratchpad/mixkit_dl/mixkit-40109-1080.mp4",
+  "license": "Mixkit Stock Video Free License",
+  "author": "",
+  "description": "Pool water surface with sun glints, no people",
+  "file": "assets/stock/files/local/mixkit-40109-1080.mp4",
+  "commercial_ok": true,
+  "share_alike": false,
+  "category": "pools",
+  "attribution": "mixkit-40109-1080.mp4 by mixkit.co (Mixkit Stock Video Free License) https://mixkit.co/free-stock-video/water-texture-of-a-swimming-pool-waving-40109/",
+  "duration": 15.79,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24.0,
+  "orientation": "horizontal"
+ }
+}
