@@ -1,0 +1,2002 @@
+[
+ {
+  "file": "references/01_PEACEFUL_LIMINAL/abandoned_pools/a_r1c1_pool_glass_dome_golden_hour.png",
+  "category": "01_PEACEFUL_LIMINAL/abandoned_pools",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Indoor pool under a ribbed glass vault, low golden sun, potted palm, loungers, mirror-still water.",
+  "borrow": "Low sun raking across water; warm-highlight / teal-shadow split; the vault grid echoed in reflections; still water as a mirror.",
+  "avoid": "Lens-flare bloom on the glazing; over-orange sky; the palm as a lazy \"tropical\" signifier.",
+  "measure": {
+   "file": "references/01_PEACEFUL_LIMINAL/abandoned_pools/a_r1c1_pool_glass_dome_golden_hour.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#453720",
+     "share": 0.203
+    },
+    {
+     "hex": "#6f553c",
+     "share": 0.184
+    },
+    {
+     "hex": "#9e8174",
+     "share": 0.182
+    },
+    {
+     "hex": "#806a59",
+     "share": 0.177
+    },
+    {
+     "hex": "#4b544c",
+     "share": 0.15
+    },
+    {
+     "hex": "#cca28a",
+     "share": 0.105
+    }
+   ],
+   "luma_mean": 0.397,
+   "black_point_p5": 0.169,
+   "white_point_p95": 0.678,
+   "contrast_std": 0.149,
+   "saturation_mean": 0.376,
+   "warm_minus_cool": 0.154,
+   "clipped_highlights_pct": 0.02,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/02_BACKROOMS_MYSTERY/yellow_corridors/a_r1c2_yellow_corridor_wallpaper_A.png",
+  "category": "02_BACKROOMS_MYSTERY/yellow_corridors",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Classic mustard-wallpaper corridor, damask pattern, recessed fluorescent strips, carpet, dead-centre vanishing point.",
+  "borrow": "Wallpaper pattern scale, flat diffuse fluorescent light, olive carpet value, side openings that hint at more space.",
+  "avoid": "It is the internet-default Backrooms frame \u2014 a centred one-point corridor. Never use it as an opening frame unaltered.",
+  "measure": {
+   "file": "references/02_BACKROOMS_MYSTERY/yellow_corridors/a_r1c2_yellow_corridor_wallpaper_A.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#453109",
+     "share": 0.206
+    },
+    {
+     "hex": "#694d13",
+     "share": 0.202
+    },
+    {
+     "hex": "#7a5b19",
+     "share": 0.186
+    },
+    {
+     "hex": "#5f450e",
+     "share": 0.176
+    },
+    {
+     "hex": "#573f0e",
+     "share": 0.153
+    },
+    {
+     "hex": "#937331",
+     "share": 0.076
+    }
+   ],
+   "luma_mean": 0.298,
+   "black_point_p5": 0.177,
+   "white_point_p95": 0.434,
+   "contrast_std": 0.093,
+   "saturation_mean": 0.816,
+   "warm_minus_cool": 0.315,
+   "clipped_highlights_pct": 0.21,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/01_PEACEFUL_LIMINAL/empty_malls/a_r1c3_mall_atrium_skylight_tree.png",
+  "category": "01_PEACEFUL_LIMINAL/empty_malls",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Two-storey mall atrium, glazed roof, balconies, a single tree in a round planter, polished stone floor.",
+  "borrow": "Overcast skylight light (soft, top-down), glossy floor reflections, balcony rhythm, one living thing as focal point.",
+  "avoid": "Over-polished CG floor; perfectly empty shopfronts with no signage at all reads as render, not memory.",
+  "measure": {
+   "file": "references/01_PEACEFUL_LIMINAL/empty_malls/a_r1c3_mall_atrium_skylight_tree.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#665442",
+     "share": 0.228
+    },
+    {
+     "hex": "#493d2b",
+     "share": 0.212
+    },
+    {
+     "hex": "#725f50",
+     "share": 0.172
+    },
+    {
+     "hex": "#8c7157",
+     "share": 0.157
+    },
+    {
+     "hex": "#7f644b",
+     "share": 0.131
+    },
+    {
+     "hex": "#ae9987",
+     "share": 0.1
+    }
+   ],
+   "luma_mean": 0.385,
+   "black_point_p5": 0.21,
+   "white_point_p95": 0.596,
+   "contrast_std": 0.122,
+   "saturation_mean": 0.349,
+   "warm_minus_cool": 0.153,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/01_PEACEFUL_LIMINAL/empty_hotels/a_r1c4_hotel_corridor_red_carpet_sconces.png",
+  "category": "01_PEACEFUL_LIMINAL/empty_hotels",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Long hotel corridor, patterned red carpet, wood doors, warm wall sconces, darkness at the end.",
+  "borrow": "Pools of sconce light alternating with shadow along the wall; patterned carpet perspective; wood warmth.",
+  "avoid": "The Shining-like red carpet + symmetric corridor is a recognisable horror quotation \u2014 keep hotels warm and specific, not referential.",
+  "measure": {
+   "file": "references/01_PEACEFUL_LIMINAL/empty_hotels/a_r1c4_hotel_corridor_red_carpet_sconces.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#30180d",
+     "share": 0.205
+    },
+    {
+     "hex": "#491f10",
+     "share": 0.202
+    },
+    {
+     "hex": "#452e17",
+     "share": 0.188
+    },
+    {
+     "hex": "#5f3d1d",
+     "share": 0.162
+    },
+    {
+     "hex": "#563218",
+     "share": 0.146
+    },
+    {
+     "hex": "#845b30",
+     "share": 0.097
+    }
+   ],
+   "luma_mean": 0.201,
+   "black_point_p5": 0.087,
+   "white_point_p95": 0.367,
+   "contrast_std": 0.095,
+   "saturation_mean": 0.716,
+   "warm_minus_cool": 0.22,
+   "clipped_highlights_pct": 0.01,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/03_DREAMCORE_NATURE/impossible_architecture/a_r2c1_door_frame_on_hill_clouds.png",
+  "category": "03_DREAMCORE_NATURE/impossible_architecture",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "A huge freestanding frame on a grassy hill, stairs leading to it, cumulus sky; through the frame a different landscape.",
+  "borrow": "One impossible object in an otherwise plausible landscape; portal framing that shows \"elsewhere\"; late-sun cloud modelling.",
+  "avoid": "Postcard sky saturation; frame scale that looks like a 3D asset dropped in (no weathering, no contact shadow).",
+  "measure": {
+   "file": "references/03_DREAMCORE_NATURE/impossible_architecture/a_r2c1_door_frame_on_hill_clouds.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#383222",
+     "share": 0.25
+    },
+    {
+     "hex": "#7d6f77",
+     "share": 0.187
+    },
+    {
+     "hex": "#535972",
+     "share": 0.181
+    },
+    {
+     "hex": "#9c8281",
+     "share": 0.158
+    },
+    {
+     "hex": "#c8987d",
+     "share": 0.126
+    },
+    {
+     "hex": "#675b5a",
+     "share": 0.097
+    }
+   ],
+   "luma_mean": 0.398,
+   "black_point_p5": 0.144,
+   "white_point_p95": 0.642,
+   "contrast_std": 0.148,
+   "saturation_mean": 0.29,
+   "warm_minus_cool": 0.071,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/01_PEACEFUL_LIMINAL/nostalgic_interiors/a_r2c2_classroom_dusk.png",
+  "category": "01_PEACEFUL_LIMINAL/nostalgic_interiors",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Empty classroom at dusk, rows of desks, pink-lavender sky in large windows, chalkboard, ceiling vents.",
+  "borrow": "Mixed light: cool interior + pink window glow; ordered furniture rows as rhythm; mundane ceiling detail sells realism.",
+  "avoid": "Overall magenta cast; every desk identical and pristine \u2014 add use-wear.",
+  "measure": {
+   "file": "references/01_PEACEFUL_LIMINAL/nostalgic_interiors/a_r2c2_classroom_dusk.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#382517",
+     "share": 0.205
+    },
+    {
+     "hex": "#724730",
+     "share": 0.202
+    },
+    {
+     "hex": "#8c583d",
+     "share": 0.184
+    },
+    {
+     "hex": "#5b3b24",
+     "share": 0.176
+    },
+    {
+     "hex": "#55321d",
+     "share": 0.148
+    },
+    {
+     "hex": "#bd8676",
+     "share": 0.086
+    }
+   ],
+   "luma_mean": 0.295,
+   "black_point_p5": 0.13,
+   "white_point_p95": 0.569,
+   "contrast_std": 0.136,
+   "saturation_mean": 0.562,
+   "warm_minus_cool": 0.226,
+   "clipped_highlights_pct": 0.41,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/06_MATERIALS_AND_DETAILS/tiles_and_water/a_r2c3_flooded_tiled_arcade.png",
+  "category": "06_MATERIALS_AND_DETAILS/tiles_and_water",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "A tiled arcade with a vaulted ceiling flooded with still water; blue tile banding; windows to greenery.",
+  "borrow": "Water as a floor (dreamcore \"indoor ocean\" done quietly); tile banding that runs under the water; teal-grey restraint.",
+  "avoid": "Too-clean caustic-free water; repeating arches without variation.",
+  "measure": {
+   "file": "references/06_MATERIALS_AND_DETAILS/tiles_and_water/a_r2c3_flooded_tiled_arcade.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#293c3e",
+     "share": 0.262
+    },
+    {
+     "hex": "#1d2c2d",
+     "share": 0.2
+    },
+    {
+     "hex": "#2f4547",
+     "share": 0.153
+    },
+    {
+     "hex": "#485857",
+     "share": 0.153
+    },
+    {
+     "hex": "#394a4a",
+     "share": 0.135
+    },
+    {
+     "hex": "#737d7d",
+     "share": 0.097
+    }
+   ],
+   "luma_mean": 0.267,
+   "black_point_p5": 0.138,
+   "white_point_p95": 0.486,
+   "contrast_std": 0.108,
+   "saturation_mean": 0.293,
+   "warm_minus_cool": -0.068,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/04_NIGHT_AND_FOG/foggy_streets/a_r2c4_foggy_park_lamp_bench.png",
+  "category": "04_NIGHT_AND_FOG/foggy_streets",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "A lone lamp post, bare tree and bench in dense lavender fog.",
+  "borrow": "Fog that falls off with distance and swallows the background; a single warm practical light against cool fog.",
+  "avoid": "Purple-washed grade; the lamp/bench/tree trio is a stock \"lonely\" composition.",
+  "measure": {
+   "file": "references/04_NIGHT_AND_FOG/foggy_streets/a_r2c4_foggy_park_lamp_bench.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#343139",
+     "share": 0.207
+    },
+    {
+     "hex": "#787090",
+     "share": 0.199
+    },
+    {
+     "hex": "#666584",
+     "share": 0.185
+    },
+    {
+     "hex": "#54546d",
+     "share": 0.163
+    },
+    {
+     "hex": "#474b61",
+     "share": 0.154
+    },
+    {
+     "hex": "#a28393",
+     "share": 0.092
+    }
+   ],
+   "luma_mean": 0.357,
+   "black_point_p5": 0.163,
+   "white_point_p95": 0.536,
+   "contrast_std": 0.123,
+   "saturation_mean": 0.233,
+   "warm_minus_cool": -0.061,
+   "clipped_highlights_pct": 0.19,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/01_PEACEFUL_LIMINAL/indoor_gardens/a_r3c1_greenhouse_garden_footbridge.png",
+  "category": "01_PEACEFUL_LIMINAL/indoor_gardens",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Victorian-style glasshouse, dense planting, a small footbridge over a pond, hazy sun shafts.",
+  "borrow": "Glazing bars casting soft structure into haze; layered foliage depth; humidity as atmosphere.",
+  "avoid": "Over-dense haze reading as smoke; colour bleeding to orange.",
+  "measure": {
+   "file": "references/01_PEACEFUL_LIMINAL/indoor_gardens/a_r3c1_greenhouse_garden_footbridge.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#322c1b",
+     "share": 0.196
+    },
+    {
+     "hex": "#67593f",
+     "share": 0.19
+    },
+    {
+     "hex": "#50442c",
+     "share": 0.181
+    },
+    {
+     "hex": "#423e29",
+     "share": 0.163
+    },
+    {
+     "hex": "#977b5f",
+     "share": 0.158
+    },
+    {
+     "hex": "#c5a28d",
+     "share": 0.113
+    }
+   ],
+   "luma_mean": 0.345,
+   "black_point_p5": 0.146,
+   "white_point_p95": 0.669,
+   "contrast_std": 0.163,
+   "saturation_mean": 0.406,
+   "warm_minus_cool": 0.15,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/05_CAMERA_AND_COMPOSITION/framing_and_reveals/a_r3c2_empty_room_sky_window.png",
+  "category": "05_CAMERA_AND_COMPOSITION/framing_and_reveals",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "A bare grey room whose only window shows a pink cloudscape; a warm sun patch on the floor.",
+  "borrow": "A frame-within-frame reveal; extreme emptiness making one element powerful; light patch as evidence of an \"outside\".",
+  "avoid": "Room geometry too simple (no skirting, sockets, texture) \u2014 believable minimalism needs a few mundane details.",
+  "measure": {
+   "file": "references/05_CAMERA_AND_COMPOSITION/framing_and_reveals/a_r3c2_empty_room_sky_window.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#504230",
+     "share": 0.248
+    },
+    {
+     "hex": "#3c3528",
+     "share": 0.204
+    },
+    {
+     "hex": "#675240",
+     "share": 0.172
+    },
+    {
+     "hex": "#584938",
+     "share": 0.146
+    },
+    {
+     "hex": "#5f4b38",
+     "share": 0.13
+    },
+    {
+     "hex": "#976f6b",
+     "share": 0.101
+    }
+   ],
+   "luma_mean": 0.299,
+   "black_point_p5": 0.193,
+   "white_point_p95": 0.514,
+   "contrast_std": 0.086,
+   "saturation_mean": 0.371,
+   "warm_minus_cool": 0.13,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/03_DREAMCORE_NATURE/floating_structures/a_r3c3_arch_stair_in_clouds.png",
+  "category": "03_DREAMCORE_NATURE/floating_structures",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "A white stair and arch fragment floating in a sea of cumulus.",
+  "borrow": "Clean white geometry against soft clouds; scale ambiguity.",
+  "avoid": "Flat pastel CG; no atmosphere between camera and object (should haze with distance).",
+  "measure": {
+   "file": "references/03_DREAMCORE_NATURE/floating_structures/a_r3c3_arch_stair_in_clouds.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#71838c",
+     "share": 0.241
+    },
+    {
+     "hex": "#666260",
+     "share": 0.203
+    },
+    {
+     "hex": "#8b8889",
+     "share": 0.164
+    },
+    {
+     "hex": "#a38979",
+     "share": 0.15
+    },
+    {
+     "hex": "#ae998f",
+     "share": 0.14
+    },
+    {
+     "hex": "#747c7e",
+     "share": 0.103
+    }
+   ],
+   "luma_mean": 0.496,
+   "black_point_p5": 0.356,
+   "white_point_p95": 0.621,
+   "contrast_std": 0.078,
+   "saturation_mean": 0.18,
+   "warm_minus_cool": 0.021,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/02_BACKROOMS_MYSTERY/underground_spaces/a_r3c4_parking_garage_wet_fluorescent.png",
+  "category": "02_BACKROOMS_MYSTERY/underground_spaces",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Low underground car park, wet floor, sparse fluorescent fixtures, a single amber light in the distance.",
+  "borrow": "Wet-floor reflections of practicals; low ceiling compression; green-yellow fluorescent cast; darkness that still shows the space.",
+  "avoid": "Heavy crushed blacks if pushed further \u2014 keep floor detail readable.",
+  "measure": {
+   "file": "references/02_BACKROOMS_MYSTERY/underground_spaces/a_r3c4_parking_garage_wet_fluorescent.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#292614",
+     "share": 0.238
+    },
+    {
+     "hex": "#1c1c10",
+     "share": 0.214
+    },
+    {
+     "hex": "#312f19",
+     "share": 0.161
+    },
+    {
+     "hex": "#464125",
+     "share": 0.15
+    },
+    {
+     "hex": "#3a341a",
+     "share": 0.14
+    },
+    {
+     "hex": "#756b3e",
+     "share": 0.096
+    }
+   ],
+   "luma_mean": 0.199,
+   "black_point_p5": 0.095,
+   "white_point_p95": 0.412,
+   "contrast_std": 0.105,
+   "saturation_mean": 0.49,
+   "warm_minus_cool": 0.105,
+   "clipped_highlights_pct": 0.01,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/04_NIGHT_AND_FOG/moonlit_locations/a_r4c1_night_outdoor_pool_diving_tower_fog.png",
+  "category": "04_NIGHT_AND_FOG/moonlit_locations",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Outdoor pool at night in fog, diving platforms silhouetted, moon behind mist.",
+  "borrow": "Moon as a diffuse disc in fog; silhouettes of recognisable architecture; cold blue-grey palette with low contrast.",
+  "avoid": "Underexposed to the point of mud; mood achieved only by darkness.",
+  "measure": {
+   "file": "references/04_NIGHT_AND_FOG/moonlit_locations/a_r4c1_night_outdoor_pool_diving_tower_fog.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#303b4a",
+     "share": 0.217
+    },
+    {
+     "hex": "#374256",
+     "share": 0.181
+    },
+    {
+     "hex": "#262d35",
+     "share": 0.178
+    },
+    {
+     "hex": "#253441",
+     "share": 0.163
+    },
+    {
+     "hex": "#313541",
+     "share": 0.152
+    },
+    {
+     "hex": "#4c5776",
+     "share": 0.109
+    }
+   ],
+   "luma_mean": 0.23,
+   "black_point_p5": 0.168,
+   "white_point_p95": 0.343,
+   "contrast_std": 0.062,
+   "saturation_mean": 0.333,
+   "warm_minus_cool": -0.101,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/02_BACKROOMS_MYSTERY/yellow_corridors/a_r4c2_yellow_corridor_wallpaper_B.png",
+  "category": "02_BACKROOMS_MYSTERY/yellow_corridors",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Near-duplicate of yellow_corridor_wallpaper_A (same layout, different pattern).",
+  "borrow": "Shows how little variation the trope has \u2014 use as a reminder to design corridor *plans*, not just textures.",
+  "avoid": "See A \u2014 also a repetition warning (two of 16 board tiles are the same shot).",
+  "measure": {
+   "file": "references/02_BACKROOMS_MYSTERY/yellow_corridors/a_r4c2_yellow_corridor_wallpaper_B.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#7c5c18",
+     "share": 0.226
+    },
+    {
+     "hex": "#493408",
+     "share": 0.209
+    },
+    {
+     "hex": "#705313",
+     "share": 0.202
+    },
+    {
+     "hex": "#664a10",
+     "share": 0.165
+    },
+    {
+     "hex": "#5b420d",
+     "share": 0.15
+    },
+    {
+     "hex": "#91712e",
+     "share": 0.049
+    }
+   ],
+   "luma_mean": 0.309,
+   "black_point_p5": 0.191,
+   "white_point_p95": 0.413,
+   "contrast_std": 0.088,
+   "saturation_mean": 0.829,
+   "warm_minus_cool": 0.333,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/03_DREAMCORE_NATURE/surreal_gardens/a_r4c3_pink_atrium_tree_skylights.png",
+  "category": "03_DREAMCORE_NATURE/surreal_gardens",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Pastel pink atrium with a tree in a circular planter under skylight openings; hazy sunrise light.",
+  "borrow": "Geometric skylight cut-outs; a tree as the only organic form; warm haze for dream softness.",
+  "avoid": "Everything pink \u2014 the grade replaces design. Use colour as an accent, not a filter.",
+  "measure": {
+   "file": "references/03_DREAMCORE_NATURE/surreal_gardens/a_r4c3_pink_atrium_tree_skylights.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#825864",
+     "share": 0.203
+    },
+    {
+     "hex": "#6a4c58",
+     "share": 0.199
+    },
+    {
+     "hex": "#54444f",
+     "share": 0.193
+    },
+    {
+     "hex": "#9d656e",
+     "share": 0.156
+    },
+    {
+     "hex": "#7b5059",
+     "share": 0.127
+    },
+    {
+     "hex": "#c9807d",
+     "share": 0.122
+    }
+   ],
+   "luma_mean": 0.381,
+   "black_point_p5": 0.259,
+   "white_point_p95": 0.568,
+   "contrast_std": 0.093,
+   "saturation_mean": 0.323,
+   "warm_minus_cool": 0.125,
+   "clipped_highlights_pct": 0.15,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/04_NIGHT_AND_FOG/atmospheric_lighting/a_r4c4_apartment_block_fog_night.png",
+  "category": "04_NIGHT_AND_FOG/atmospheric_lighting",
+  "source": "moodboard A (16-tile grid)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "A distant apartment block with a few lit windows in fog, power lines and bare trees.",
+  "borrow": "Sparse lit windows as signs of life; fog stacking depth planes; telegraph-pole silhouette.",
+  "avoid": "Too blue / too dark \u2014 keep some colour separation between fog and sky.",
+  "measure": {
+   "file": "references/04_NIGHT_AND_FOG/atmospheric_lighting/a_r4c4_apartment_block_fog_night.png",
+   "size": [
+    380,
+    252
+   ],
+   "palette": [
+    {
+     "hex": "#141716",
+     "share": 0.206
+    },
+    {
+     "hex": "#343e50",
+     "share": 0.19
+    },
+    {
+     "hex": "#1b1f23",
+     "share": 0.167
+    },
+    {
+     "hex": "#3f4b65",
+     "share": 0.159
+    },
+    {
+     "hex": "#495471",
+     "share": 0.14
+    },
+    {
+     "hex": "#232931",
+     "share": 0.138
+    }
+   ],
+   "luma_mean": 0.197,
+   "black_point_p5": 0.076,
+   "white_point_p95": 0.328,
+   "contrast_std": 0.09,
+   "saturation_mean": 0.285,
+   "warm_minus_cool": -0.08,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/01_PEACEFUL_LIMINAL/abandoned_pools/b_01_pool_tropical_hall_sunset.png",
+  "category": "01_PEACEFUL_LIMINAL/abandoned_pools",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Large indoor pool with ladders, loungers, palms, lifeguard chair, warm sunset through a glass wall.",
+  "borrow": "Real pool hardware (ladders, lane edge, drains) as believability anchors; low warm sun against cool water.",
+  "avoid": "Over-glossy wet floor and lens bloom.",
+  "measure": {
+   "file": "references/01_PEACEFUL_LIMINAL/abandoned_pools/b_01_pool_tropical_hall_sunset.png",
+   "size": [
+    556,
+    416
+   ],
+   "palette": [
+    {
+     "hex": "#20382c",
+     "share": 0.256
+    },
+    {
+     "hex": "#4f4530",
+     "share": 0.191
+    },
+    {
+     "hex": "#5a5642",
+     "share": 0.163
+    },
+    {
+     "hex": "#7b5b40",
+     "share": 0.148
+    },
+    {
+     "hex": "#8a6e53",
+     "share": 0.137
+    },
+    {
+     "hex": "#cba281",
+     "share": 0.105
+    }
+   ],
+   "luma_mean": 0.348,
+   "black_point_p5": 0.156,
+   "white_point_p95": 0.686,
+   "contrast_std": 0.154,
+   "saturation_mean": 0.426,
+   "warm_minus_cool": 0.125,
+   "clipped_highlights_pct": 0.03,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/02_BACKROOMS_MYSTERY/endless_offices/b_02_yellow_pillar_hall.png",
+  "category": "02_BACKROOMS_MYSTERY/endless_offices",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Vast yellow room broken by wallpapered pillars, drop ceiling with panels receding to infinity.",
+  "borrow": "Repetition by pillars instead of walls \u2014 open but endless; panel rhythm as a depth gauge.",
+  "avoid": "Pure monochrome yellow \u2014 introduce stains, wear and a second colour.",
+  "measure": {
+   "file": "references/02_BACKROOMS_MYSTERY/endless_offices/b_02_yellow_pillar_hall.png",
+   "size": [
+    556,
+    416
+   ],
+   "palette": [
+    {
+     "hex": "#986a0f",
+     "share": 0.215
+    },
+    {
+     "hex": "#845b08",
+     "share": 0.201
+    },
+    {
+     "hex": "#704c05",
+     "share": 0.177
+    },
+    {
+     "hex": "#785205",
+     "share": 0.175
+    },
+    {
+     "hex": "#614204",
+     "share": 0.17
+    },
+    {
+     "hex": "#b68a32",
+     "share": 0.062
+    }
+   ],
+   "luma_mean": 0.366,
+   "black_point_p5": 0.249,
+   "white_point_p95": 0.51,
+   "contrast_std": 0.105,
+   "saturation_mean": 0.92,
+   "warm_minus_cool": 0.458,
+   "clipped_highlights_pct": 0.37,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/01_PEACEFUL_LIMINAL/empty_malls/b_03_mall_glass_vault_escalator.png",
+  "category": "01_PEACEFUL_LIMINAL/empty_malls",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Mall under a barrel-vaulted glass roof, escalator, tree, marble floor, warm evening light.",
+  "borrow": "Vault structure, escalator as a time-period marker, reflections of storefront light.",
+  "avoid": "Indistinct shop signage blobs (AI tell).",
+  "measure": {
+   "file": "references/01_PEACEFUL_LIMINAL/empty_malls/b_03_mall_glass_vault_escalator.png",
+   "size": [
+    553,
+    416
+   ],
+   "palette": [
+    {
+     "hex": "#3a2b19",
+     "share": 0.195
+    },
+    {
+     "hex": "#76563e",
+     "share": 0.195
+    },
+    {
+     "hex": "#66462a",
+     "share": 0.18
+    },
+    {
+     "hex": "#8e705f",
+     "share": 0.167
+    },
+    {
+     "hex": "#533e28",
+     "share": 0.165
+    },
+    {
+     "hex": "#bfa49d",
+     "share": 0.098
+    }
+   ],
+   "luma_mean": 0.344,
+   "black_point_p5": 0.142,
+   "white_point_p95": 0.694,
+   "contrast_std": 0.158,
+   "saturation_mean": 0.462,
+   "warm_minus_cool": 0.178,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/04_NIGHT_AND_FOG/rainy_environments/b_04_motel_lot_fog_rain_neon.png",
+  "category": "04_NIGHT_AND_FOG/rainy_environments",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Rain-wet motel car park at night in fog, sodium street lamp, red MOTEL neon.",
+  "borrow": "Wet asphalt reflections, sodium vs neon colour contrast, fog halos around lamps.",
+  "avoid": "Contains on-image text (MOTEL) \u2014 fine as diegetic signage, but never copy the frame; neon-noir clich\u00e9.",
+  "measure": {
+   "file": "references/04_NIGHT_AND_FOG/rainy_environments/b_04_motel_lot_fog_rain_neon.png",
+   "size": [
+    463,
+    337
+   ],
+   "palette": [
+    {
+     "hex": "#34343b",
+     "share": 0.225
+    },
+    {
+     "hex": "#222122",
+     "share": 0.218
+    },
+    {
+     "hex": "#392b2b",
+     "share": 0.173
+    },
+    {
+     "hex": "#534548",
+     "share": 0.161
+    },
+    {
+     "hex": "#44393a",
+     "share": 0.118
+    },
+    {
+     "hex": "#786165",
+     "share": 0.105
+    }
+   ],
+   "luma_mean": 0.223,
+   "black_point_p5": 0.107,
+   "white_point_p95": 0.392,
+   "contrast_std": 0.094,
+   "saturation_mean": 0.207,
+   "warm_minus_cool": 0.031,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/01_PEACEFUL_LIMINAL/empty_hotels/b_05_motel_room_lamp_crt_dusk.png",
+  "category": "01_PEACEFUL_LIMINAL/empty_hotels",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Motel room: bedside lamp, CRT TV, floral wallpaper, blue-hour window.",
+  "borrow": "Warm practical + cool window mix; period objects (CRT) that date the memory; patterned textiles.",
+  "avoid": "Everything perfectly placed \u2014 add a creased bedspread or open curtain.",
+  "measure": {
+   "file": "references/01_PEACEFUL_LIMINAL/empty_hotels/b_05_motel_room_lamp_crt_dusk.png",
+   "size": [
+    443,
+    337
+   ],
+   "palette": [
+    {
+     "hex": "#1a1410",
+     "share": 0.199
+    },
+    {
+     "hex": "#4b3424",
+     "share": 0.196
+    },
+    {
+     "hex": "#62412c",
+     "share": 0.178
+    },
+    {
+     "hex": "#3d2a1b",
+     "share": 0.173
+    },
+    {
+     "hex": "#2c231c",
+     "share": 0.158
+    },
+    {
+     "hex": "#986e51",
+     "share": 0.097
+    }
+   ],
+   "luma_mean": 0.211,
+   "black_point_p5": 0.057,
+   "white_point_p95": 0.446,
+   "contrast_std": 0.127,
+   "saturation_mean": 0.51,
+   "warm_minus_cool": 0.137,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.21
+  }
+ },
+ {
+  "file": "references/02_BACKROOMS_MYSTERY/empty_schools/b_06_school_corridor_lockers_glossy.png",
+  "category": "02_BACKROOMS_MYSTERY/empty_schools",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "School corridor with lockers, glossy floor, fluorescent panels, daylight at the far end.",
+  "borrow": "Glossy floor reflections doubling the light panels; daylight vs fluorescent colour temperature at the end.",
+  "avoid": "Centred one-point perspective again.",
+  "measure": {
+   "file": "references/02_BACKROOMS_MYSTERY/empty_schools/b_06_school_corridor_lockers_glossy.png",
+   "size": [
+    405,
+    337
+   ],
+   "palette": [
+    {
+     "hex": "#574635",
+     "share": 0.204
+    },
+    {
+     "hex": "#625041",
+     "share": 0.198
+    },
+    {
+     "hex": "#463b2d",
+     "share": 0.177
+    },
+    {
+     "hex": "#52402c",
+     "share": 0.176
+    },
+    {
+     "hex": "#312b22",
+     "share": 0.174
+    },
+    {
+     "hex": "#837876",
+     "share": 0.072
+    }
+   ],
+   "luma_mean": 0.28,
+   "black_point_p5": 0.135,
+   "white_point_p95": 0.442,
+   "contrast_std": 0.112,
+   "saturation_mean": 0.353,
+   "warm_minus_cool": 0.103,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/03_DREAMCORE_NATURE/surreal_gardens/b_07_garden_tree_arch_stair_pink_sky.png",
+  "category": "03_DREAMCORE_NATURE/surreal_gardens",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Garden with a tree, a white arch and sweeping stairs under a pink sky.",
+  "borrow": "Classical white architecture in nature; soft light.",
+  "avoid": "Overcrowded with signifiers (tree + arch + stairs + pink sky) \u2014 pick one.",
+  "measure": {
+   "file": "references/03_DREAMCORE_NATURE/surreal_gardens/b_07_garden_tree_arch_stair_pink_sky.png",
+   "size": [
+    350,
+    337
+   ],
+   "palette": [
+    {
+     "hex": "#302c20",
+     "share": 0.207
+    },
+    {
+     "hex": "#746657",
+     "share": 0.182
+    },
+    {
+     "hex": "#604d3d",
+     "share": 0.17
+    },
+    {
+     "hex": "#484533",
+     "share": 0.165
+    },
+    {
+     "hex": "#747f91",
+     "share": 0.162
+    },
+    {
+     "hex": "#b89b99",
+     "share": 0.115
+    }
+   ],
+   "luma_mean": 0.362,
+   "black_point_p5": 0.127,
+   "white_point_p95": 0.661,
+   "contrast_std": 0.158,
+   "saturation_mean": 0.338,
+   "warm_minus_cool": 0.074,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/05_CAMERA_AND_COMPOSITION/symmetrical_compositions/b_08_rotunda_column_skylights.png",
+  "category": "05_CAMERA_AND_COMPOSITION/symmetrical_compositions",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Circular rotunda, central column, ring of skylights, tiled floor.",
+  "borrow": "Radial symmetry and a central axis; skylight ring as a graphic shape.",
+  "avoid": "Slight fisheye \u2014 keep verticals straight.",
+  "measure": {
+   "file": "references/05_CAMERA_AND_COMPOSITION/symmetrical_compositions/b_08_rotunda_column_skylights.png",
+   "size": [
+    190,
+    181
+   ],
+   "palette": [
+    {
+     "hex": "#664d31",
+     "share": 0.265
+    },
+    {
+     "hex": "#513d24",
+     "share": 0.21
+    },
+    {
+     "hex": "#926f4e",
+     "share": 0.151
+    },
+    {
+     "hex": "#71593f",
+     "share": 0.142
+    },
+    {
+     "hex": "#82603d",
+     "share": 0.121
+    },
+    {
+     "hex": "#b28b68",
+     "share": 0.111
+    }
+   ],
+   "luma_mean": 0.368,
+   "black_point_p5": 0.235,
+   "white_point_p95": 0.574,
+   "contrast_std": 0.107,
+   "saturation_mean": 0.498,
+   "warm_minus_cool": 0.225,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/01_PEACEFUL_LIMINAL/indoor_gardens/b_09_glasshouse_arcade_palms.png",
+  "category": "01_PEACEFUL_LIMINAL/indoor_gardens",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Long glass arcade filled with palms, a tiled path, soft daylight.",
+  "borrow": "Leading path through vegetation; glass roof rhythm; foreground foliage framing.",
+  "avoid": "Detail mush in distant foliage.",
+  "measure": {
+   "file": "references/01_PEACEFUL_LIMINAL/indoor_gardens/b_09_glasshouse_arcade_palms.png",
+   "size": [
+    203,
+    181
+   ],
+   "palette": [
+    {
+     "hex": "#1f241b",
+     "share": 0.202
+    },
+    {
+     "hex": "#575046",
+     "share": 0.198
+    },
+    {
+     "hex": "#333529",
+     "share": 0.174
+    },
+    {
+     "hex": "#443e36",
+     "share": 0.164
+    },
+    {
+     "hex": "#776861",
+     "share": 0.154
+    },
+    {
+     "hex": "#a49295",
+     "share": 0.107
+    }
+   ],
+   "luma_mean": 0.296,
+   "black_point_p5": 0.101,
+   "white_point_p95": 0.606,
+   "contrast_std": 0.15,
+   "saturation_mean": 0.234,
+   "warm_minus_cool": 0.05,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/05_CAMERA_AND_COMPOSITION/framing_and_reveals/b_10_corridor_arch_to_sky.png",
+  "category": "05_CAMERA_AND_COMPOSITION/framing_and_reveals",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Plain corridor ending in an arch that opens onto sky and landscape.",
+  "borrow": "Destination-as-reveal; dark frame / bright exit exposure ratio.",
+  "avoid": "Floor reflection too mirror-like for the material.",
+  "measure": {
+   "file": "references/05_CAMERA_AND_COMPOSITION/framing_and_reveals/b_10_corridor_arch_to_sky.png",
+   "size": [
+    201,
+    181
+   ],
+   "palette": [
+    {
+     "hex": "#312c25",
+     "share": 0.195
+    },
+    {
+     "hex": "#463d35",
+     "share": 0.194
+    },
+    {
+     "hex": "#26231d",
+     "share": 0.172
+    },
+    {
+     "hex": "#3a3126",
+     "share": 0.171
+    },
+    {
+     "hex": "#67544b",
+     "share": 0.14
+    },
+    {
+     "hex": "#8f8289",
+     "share": 0.127
+    }
+   ],
+   "luma_mean": 0.255,
+   "black_point_p5": 0.123,
+   "white_point_p95": 0.537,
+   "contrast_std": 0.127,
+   "saturation_mean": 0.287,
+   "warm_minus_cool": 0.059,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/03_DREAMCORE_NATURE/dreamlike_forests/b_11_misty_forest_path.png",
+  "category": "03_DREAMCORE_NATURE/dreamlike_forests",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Dark conifer forest path in mist, dusk.",
+  "borrow": "Depth through layered mist; the path as an invitation.",
+  "avoid": "Very dark and generic; a forest needs a liminal signature (a door, a lamp, a structure) to belong here.",
+  "measure": {
+   "file": "references/03_DREAMCORE_NATURE/dreamlike_forests/b_11_misty_forest_path.png",
+   "size": [
+    201,
+    181
+   ],
+   "palette": [
+    {
+     "hex": "#161c1c",
+     "share": 0.265
+    },
+    {
+     "hex": "#0e1111",
+     "share": 0.217
+    },
+    {
+     "hex": "#1b2427",
+     "share": 0.148
+    },
+    {
+     "hex": "#333c4a",
+     "share": 0.148
+    },
+    {
+     "hex": "#242d35",
+     "share": 0.127
+    },
+    {
+     "hex": "#6c7087",
+     "share": 0.094
+    }
+   ],
+   "luma_mean": 0.167,
+   "black_point_p5": 0.049,
+   "white_point_p95": 0.499,
+   "contrast_std": 0.126,
+   "saturation_mean": 0.265,
+   "warm_minus_cool": -0.048,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.26
+  }
+ },
+ {
+  "file": "references/03_DREAMCORE_NATURE/surreal_landscapes/b_12_rooftop_satellite_dish_dusk_city.png",
+  "category": "03_DREAMCORE_NATURE/surreal_landscapes",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Concrete rooftop with a satellite dish against a lavender dusk city skyline.",
+  "borrow": "Utility architecture as poetry; dusk gradient; quiet urban horizon.",
+  "avoid": "Pink-purple skies are overused across the board \u2014 vary time of day.",
+  "measure": {
+   "file": "references/03_DREAMCORE_NATURE/surreal_landscapes/b_12_rooftop_satellite_dish_dusk_city.png",
+   "size": [
+    237,
+    181
+   ],
+   "palette": [
+    {
+     "hex": "#5d5975",
+     "share": 0.243
+    },
+    {
+     "hex": "#262933",
+     "share": 0.195
+    },
+    {
+     "hex": "#191c22",
+     "share": 0.192
+    },
+    {
+     "hex": "#745f78",
+     "share": 0.145
+    },
+    {
+     "hex": "#896a80",
+     "share": 0.117
+    },
+    {
+     "hex": "#363644",
+     "share": 0.109
+    }
+   ],
+   "luma_mean": 0.272,
+   "black_point_p5": 0.085,
+   "white_point_p95": 0.456,
+   "contrast_std": 0.13,
+   "saturation_mean": 0.245,
+   "warm_minus_cool": -0.043,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/03_DREAMCORE_NATURE/floating_structures/b_13_stair_to_lit_door_in_clouds.png",
+  "category": "03_DREAMCORE_NATURE/floating_structures",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "A long stair rising through clouds to a glowing doorway.",
+  "borrow": "Warm interior light in a cold sky as the emotional pull.",
+  "avoid": "Too literal \"stairway to heaven\".",
+  "measure": {
+   "file": "references/03_DREAMCORE_NATURE/floating_structures/b_13_stair_to_lit_door_in_clouds.png",
+   "size": [
+    189,
+    181
+   ],
+   "palette": [
+    {
+     "hex": "#6e76a2",
+     "share": 0.217
+    },
+    {
+     "hex": "#4b465b",
+     "share": 0.211
+    },
+    {
+     "hex": "#486497",
+     "share": 0.188
+    },
+    {
+     "hex": "#8985ab",
+     "share": 0.167
+    },
+    {
+     "hex": "#c1a4ae",
+     "share": 0.109
+    },
+    {
+     "hex": "#6a668b",
+     "share": 0.109
+    }
+   ],
+   "luma_mean": 0.441,
+   "black_point_p5": 0.234,
+   "white_point_p95": 0.689,
+   "contrast_std": 0.128,
+   "saturation_mean": 0.324,
+   "warm_minus_cool": -0.126,
+   "clipped_highlights_pct": 0.08,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/04_NIGHT_AND_FOG/dark_hotels/b_14_red_lit_corridor.png",
+  "category": "04_NIGHT_AND_FOG/dark_hotels",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Corridor bathed in red light, darkness at the end.",
+  "borrow": "Single-colour practical light defining a whole space.",
+  "avoid": "Red = horror shorthand; use only with intent.",
+  "measure": {
+   "file": "references/04_NIGHT_AND_FOG/dark_hotels/b_14_red_lit_corridor.png",
+   "size": [
+    221,
+    181
+   ],
+   "palette": [
+    {
+     "hex": "#3b1818",
+     "share": 0.246
+    },
+    {
+     "hex": "#2c1414",
+     "share": 0.182
+    },
+    {
+     "hex": "#4f181b",
+     "share": 0.162
+    },
+    {
+     "hex": "#561d1e",
+     "share": 0.146
+    },
+    {
+     "hex": "#712523",
+     "share": 0.144
+    },
+    {
+     "hex": "#86332e",
+     "share": 0.12
+    }
+   ],
+   "luma_mean": 0.16,
+   "black_point_p5": 0.084,
+   "white_point_p95": 0.274,
+   "contrast_std": 0.062,
+   "saturation_mean": 0.632,
+   "warm_minus_cool": 0.206,
+   "clipped_highlights_pct": 0.02,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/04_NIGHT_AND_FOG/moonlit_locations/b_15_moon_over_sea_clouds.png",
+  "category": "04_NIGHT_AND_FOG/moonlit_locations",
+  "source": "moodboard B (15-tile collage)",
+  "rights": "User-supplied moodboard (tile crop). Original creator/generator unknown \u2014 likely AI-generated. INTERNAL REFERENCE ONLY: do not publish, trace or reuse in videos/thumbnails.",
+  "description": "Full moon over a calm sea with low clouds.",
+  "borrow": "Moon glitter path on water; minimal composition.",
+  "avoid": "Oversized, over-sharp moon (classic AI tell).",
+  "measure": {
+   "file": "references/04_NIGHT_AND_FOG/moonlit_locations/b_15_moon_over_sea_clouds.png",
+   "size": [
+    207,
+    181
+   ],
+   "palette": [
+    {
+     "hex": "#334960",
+     "share": 0.209
+    },
+    {
+     "hex": "#253b4f",
+     "share": 0.208
+    },
+    {
+     "hex": "#111d25",
+     "share": 0.202
+    },
+    {
+     "hex": "#162b3a",
+     "share": 0.159
+    },
+    {
+     "hex": "#1c2e3d",
+     "share": 0.152
+    },
+    {
+     "hex": "#646f81",
+     "share": 0.071
+    }
+   ],
+   "luma_mean": 0.213,
+   "black_point_p5": 0.082,
+   "white_point_p95": 0.414,
+   "contrast_std": 0.119,
+   "saturation_mean": 0.493,
+   "warm_minus_cool": -0.13,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/01_PEACEFUL_LIMINAL/sunlit_corridors/LW_threshold_house_school_corridor.png",
+  "category": "01_PEACEFUL_LIMINAL/sunlit_corridors",
+  "source": "Liminal Worlds look-dev render (p2_0.png)",
+  "rights": "Liminal Worlds render (own work, procedural WebGL). Owned \u2014 free to use anywhere.",
+  "description": "School corridor at 4:40 pm from P2 \u2014 window light patches across terrazzo and lockers, planar floor reflections.",
+  "borrow": "Exactly the target \"sunlit corridor\": light patches as composition; mint/cream/pastel-blue palette.",
+  "avoid": "Slightly flat ceiling; could use more wear.",
+  "measure": {
+   "file": "references/01_PEACEFUL_LIMINAL/sunlit_corridors/LW_threshold_house_school_corridor.png",
+   "size": [
+    540,
+    960
+   ],
+   "palette": [
+    {
+     "hex": "#9f9187",
+     "share": 0.211
+    },
+    {
+     "hex": "#c1b6b2",
+     "share": 0.196
+    },
+    {
+     "hex": "#d4c9c5",
+     "share": 0.166
+    },
+    {
+     "hex": "#b6a79e",
+     "share": 0.154
+    },
+    {
+     "hex": "#a8a3a4",
+     "share": 0.153
+    },
+    {
+     "hex": "#e5dcd7",
+     "share": 0.118
+    }
+   ],
+   "luma_mean": 0.699,
+   "black_point_p5": 0.547,
+   "white_point_p95": 0.878,
+   "contrast_std": 0.099,
+   "saturation_mean": 0.097,
+   "warm_minus_cool": 0.065,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/05_CAMERA_AND_COMPOSITION/reflections/LW_halcyon_baths_water_caustics.png",
+  "category": "05_CAMERA_AND_COMPOSITION/reflections",
+  "source": "Liminal Worlds look-dev render (p1f_10.png)",
+  "rights": "Liminal Worlds render (own work, procedural WebGL). Owned \u2014 free to use anywhere.",
+  "description": "P1 at the 2 m crest \u2014 caustic bands under sunbeams, glass lantern strips reflected in the pool.",
+  "borrow": "Caustics placed by real light geometry; beams that converge with the architecture.",
+  "avoid": "Haze slightly heavy in the upper frame.",
+  "measure": {
+   "file": "references/05_CAMERA_AND_COMPOSITION/reflections/LW_halcyon_baths_water_caustics.png",
+   "size": [
+    1080,
+    1920
+   ],
+   "palette": [
+    {
+     "hex": "#4cabb2",
+     "share": 0.288
+    },
+    {
+     "hex": "#7cb9bb",
+     "share": 0.191
+    },
+    {
+     "hex": "#d1ccc8",
+     "share": 0.189
+    },
+    {
+     "hex": "#ded7d1",
+     "share": 0.15
+    },
+    {
+     "hex": "#eae3dc",
+     "share": 0.136
+    },
+    {
+     "hex": "#88caca",
+     "share": 0.046
+    }
+   ],
+   "luma_mean": 0.734,
+   "black_point_p5": 0.565,
+   "white_point_p95": 0.9,
+   "contrast_std": 0.111,
+   "saturation_mean": 0.281,
+   "warm_minus_cool": -0.164,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/05_CAMERA_AND_COMPOSITION/deep_perspective/LW_meridian_annex_straight_corridor.png",
+  "category": "05_CAMERA_AND_COMPOSITION/deep_perspective",
+  "source": "Liminal Worlds look-dev render (p3_43.png)",
+  "rights": "Liminal Worlds render (own work, procedural WebGL). Owned \u2014 free to use anywhere.",
+  "description": "P3 straight corridor \u2014 panel rhythm as a depth gauge, doors repeating to infinity.",
+  "borrow": "Depth read through repetition + falloff, not just fog.",
+  "avoid": "Centred one-point perspective: allowed here because the story is \"it never ends\" \u2014 not as a default.",
+  "measure": {
+   "file": "references/05_CAMERA_AND_COMPOSITION/deep_perspective/LW_meridian_annex_straight_corridor.png",
+   "size": [
+    432,
+    768
+   ],
+   "palette": [
+    {
+     "hex": "#ad993e",
+     "share": 0.226
+    },
+    {
+     "hex": "#7e6c2c",
+     "share": 0.188
+    },
+    {
+     "hex": "#8e7e34",
+     "share": 0.184
+    },
+    {
+     "hex": "#c5b04c",
+     "share": 0.168
+    },
+    {
+     "hex": "#9a8737",
+     "share": 0.158
+    },
+    {
+     "hex": "#e0d076",
+     "share": 0.076
+    }
+   ],
+   "luma_mean": 0.566,
+   "black_point_p5": 0.394,
+   "white_point_p95": 0.767,
+   "contrast_std": 0.129,
+   "saturation_mean": 0.621,
+   "warm_minus_cool": 0.395,
+   "clipped_highlights_pct": 2.57,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/05_CAMERA_AND_COMPOSITION/wide_establishing_shots/LW_meridian_annex_grid_top_view.png",
+  "category": "05_CAMERA_AND_COMPOSITION/wide_establishing_shots",
+  "source": "Liminal Worlds look-dev render (p3_35.5.png)",
+  "rights": "Liminal Worlds render (own work, procedural WebGL). Owned \u2014 free to use anywhere.",
+  "description": "P3 architectural cutaway \u2014 the endless grid of identical lit loops from above.",
+  "borrow": "Top-down cutaway as a reveal device; architecture as pattern.",
+  "avoid": "\u2014",
+  "measure": {
+   "file": "references/05_CAMERA_AND_COMPOSITION/wide_establishing_shots/LW_meridian_annex_grid_top_view.png",
+   "size": [
+    432,
+    768
+   ],
+   "palette": [
+    {
+     "hex": "#87762b",
+     "share": 0.237
+    },
+    {
+     "hex": "#080701",
+     "share": 0.221
+    },
+    {
+     "hex": "#040400",
+     "share": 0.178
+    },
+    {
+     "hex": "#060501",
+     "share": 0.14
+    },
+    {
+     "hex": "#5b4f1c",
+     "share": 0.116
+    },
+    {
+     "hex": "#968332",
+     "share": 0.107
+    }
+   ],
+   "luma_mean": 0.21,
+   "black_point_p5": 0.012,
+   "white_point_p95": 0.504,
+   "contrast_std": 0.209,
+   "saturation_mean": 0.776,
+   "warm_minus_cool": 0.169,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 20.24
+  }
+ },
+ {
+  "file": "references/06_MATERIALS_AND_DETAILS/fluorescent_lighting/LW_meridian_annex_panels.png",
+  "category": "06_MATERIALS_AND_DETAILS/fluorescent_lighting",
+  "source": "Liminal Worlds look-dev render (p3_15.png)",
+  "rights": "Liminal Worlds render (own work, procedural WebGL). Owned \u2014 free to use anywhere.",
+  "description": "P3 loop corridor \u2014 0.6 m tile grid, 1.2 m panels every 2.4 m, EXIT sign.",
+  "borrow": "Real fixture spacing and per-panel light pools.",
+  "avoid": "Wallpaper reads too clean at distance.",
+  "measure": {
+   "file": "references/06_MATERIALS_AND_DETAILS/fluorescent_lighting/LW_meridian_annex_panels.png",
+   "size": [
+    432,
+    768
+   ],
+   "palette": [
+    {
+     "hex": "#c5af49",
+     "share": 0.218
+    },
+    {
+     "hex": "#d4c05a",
+     "share": 0.2
+    },
+    {
+     "hex": "#948437",
+     "share": 0.191
+    },
+    {
+     "hex": "#7f6e2d",
+     "share": 0.183
+    },
+    {
+     "hex": "#a3903b",
+     "share": 0.135
+    },
+    {
+     "hex": "#e3d27a",
+     "share": 0.073
+    }
+   ],
+   "luma_mean": 0.605,
+   "black_point_p5": 0.395,
+   "white_point_p95": 0.798,
+   "contrast_std": 0.142,
+   "saturation_mean": 0.608,
+   "warm_minus_cool": 0.411,
+   "clipped_highlights_pct": 1.03,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/06_MATERIALS_AND_DETAILS/environmental_details/LW_threshold_house_hotel_carpet.png",
+  "category": "06_MATERIALS_AND_DETAILS/environmental_details",
+  "source": "Liminal Worlds look-dev render (p2_32.png)",
+  "rights": "Liminal Worlds render (own work, procedural WebGL). Owned \u2014 free to use anywhere.",
+  "description": "P2 hotel corridor \u2014 diamond carpet, pinstripe wallpaper, wainscot, sconces, room numbers, sunset through the end door.",
+  "borrow": "Layered period details: carpet + wainscot + sconce + brass numbers.",
+  "avoid": "\u2014",
+  "measure": {
+   "file": "references/06_MATERIALS_AND_DETAILS/environmental_details/LW_threshold_house_hotel_carpet.png",
+   "size": [
+    540,
+    960
+   ],
+   "palette": [
+    {
+     "hex": "#ab9283",
+     "share": 0.223
+    },
+    {
+     "hex": "#c1a395",
+     "share": 0.2
+    },
+    {
+     "hex": "#d0b2a1",
+     "share": 0.175
+    },
+    {
+     "hex": "#b79685",
+     "share": 0.166
+    },
+    {
+     "hex": "#9d867a",
+     "share": 0.129
+    },
+    {
+     "hex": "#e4cbba",
+     "share": 0.107
+    }
+   ],
+   "luma_mean": 0.646,
+   "black_point_p5": 0.513,
+   "white_point_p95": 0.819,
+   "contrast_std": 0.092,
+   "saturation_mean": 0.226,
+   "warm_minus_cool": 0.167,
+   "clipped_highlights_pct": 0.03,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/07_NEGATIVE_REFERENCES/unwanted_visual_effects/LW_NEG_overblown_volumetric_haze.png",
+  "category": "07_NEGATIVE_REFERENCES/unwanted_visual_effects",
+  "source": "Liminal Worlds look-dev render (p1_v0.07.png)",
+  "rights": "Liminal Worlds render (own work, procedural WebGL). Owned \u2014 free to use anywhere.",
+  "description": "Rejected look-dev frame from P1: volumetric density too high \u2014 the whole upper frame turned to milk.",
+  "borrow": "Nothing \u2014 this is what \"too much atmosphere\" looks like.",
+  "avoid": "Haze that erases architecture; low contrast everywhere; beams invisible because everything glows.",
+  "measure": {
+   "file": "references/07_NEGATIVE_REFERENCES/unwanted_visual_effects/LW_NEG_overblown_volumetric_haze.png",
+   "size": [
+    540,
+    960
+   ],
+   "palette": [
+    {
+     "hex": "#34a7af",
+     "share": 0.333
+    },
+    {
+     "hex": "#e2d9ce",
+     "share": 0.222
+    },
+    {
+     "hex": "#3a9299",
+     "share": 0.158
+    },
+    {
+     "hex": "#b4c2be",
+     "share": 0.142
+    },
+    {
+     "hex": "#f1e8df",
+     "share": 0.136
+    },
+    {
+     "hex": "#52abaf",
+     "share": 0.008
+    }
+   ],
+   "luma_mean": 0.682,
+   "black_point_p5": 0.478,
+   "white_point_p95": 0.922,
+   "contrast_std": 0.158,
+   "saturation_mean": 0.371,
+   "warm_minus_cool": -0.186,
+   "clipped_highlights_pct": 0.06,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/07_NEGATIVE_REFERENCES/unwanted_visual_effects/LW_NEG_washed_out_fog_and_flat_roof.png",
+  "category": "07_NEGATIVE_REFERENCES/unwanted_visual_effects",
+  "source": "Liminal Worlds look-dev render (p1_0.png)",
+  "rights": "Liminal Worlds render (own work, procedural WebGL). Owned \u2014 free to use anywhere.",
+  "description": "First P1 frame before fixes: fog density and fog colour too bright, roof reading as flat white.",
+  "borrow": "Nothing.",
+  "avoid": "Fog colour brighter than the lit subject; no shadow structure; overexposed sky region.",
+  "measure": {
+   "file": "references/07_NEGATIVE_REFERENCES/unwanted_visual_effects/LW_NEG_washed_out_fog_and_flat_roof.png",
+   "size": [
+    540,
+    960
+   ],
+   "palette": [
+    {
+     "hex": "#e0d6cc",
+     "share": 0.261
+    },
+    {
+     "hex": "#69dad4",
+     "share": 0.207
+    },
+    {
+     "hex": "#6ca2a1",
+     "share": 0.202
+    },
+    {
+     "hex": "#a0c2bc",
+     "share": 0.128
+    },
+    {
+     "hex": "#eee6de",
+     "share": 0.122
+    },
+    {
+     "hex": "#afe0da",
+     "share": 0.08
+    }
+   ],
+   "luma_mean": 0.752,
+   "black_point_p5": 0.545,
+   "white_point_p95": 0.916,
+   "contrast_std": 0.12,
+   "saturation_mean": 0.275,
+   "warm_minus_cool": -0.134,
+   "clipped_highlights_pct": 1.17,
+   "crushed_shadows_pct": 0.0
+  }
+ },
+ {
+  "file": "references/07_NEGATIVE_REFERENCES/bad_compositions/LW_NEG_shading_zfight_pattern.png",
+  "category": "07_NEGATIVE_REFERENCES/bad_compositions",
+  "source": "Liminal Worlds look-dev render (p2_14.png)",
+  "rights": "Liminal Worlds render (own work, procedural WebGL). Owned \u2014 free to use anywhere.",
+  "description": "Rejected P2 frame \u2014 a lighting bug produced a screen-door pattern on the wall; also a weak, empty composition (subject out of frame).",
+  "borrow": "Nothing.",
+  "avoid": "Technical artefacts; framing that misses the subject (the chair rows were outside the vertical frame).",
+  "measure": {
+   "file": "references/07_NEGATIVE_REFERENCES/bad_compositions/LW_NEG_shading_zfight_pattern.png",
+   "size": [
+    540,
+    960
+   ],
+   "palette": [
+    {
+     "hex": "#c1a1a4",
+     "share": 0.209
+    },
+    {
+     "hex": "#9c8085",
+     "share": 0.201
+    },
+    {
+     "hex": "#c8b0b1",
+     "share": 0.171
+    },
+    {
+     "hex": "#a99091",
+     "share": 0.162
+    },
+    {
+     "hex": "#b5959a",
+     "share": 0.149
+    },
+    {
+     "hex": "#e9ddd8",
+     "share": 0.107
+    }
+   ],
+   "luma_mean": 0.647,
+   "black_point_p5": 0.501,
+   "white_point_p95": 0.914,
+   "contrast_std": 0.111,
+   "saturation_mean": 0.153,
+   "warm_minus_cool": 0.096,
+   "clipped_highlights_pct": 0.0,
+   "crushed_shadows_pct": 0.0
+  }
+ }
+]
