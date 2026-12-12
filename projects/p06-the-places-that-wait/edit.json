@@ -1,0 +1,13 @@
+{"format": "vertical", "fps": 30, "mode": "backrooms",
+ "shots": [
+  {"id": "s_office",  "beat": "hook",    "asset": "file:build/p06-the-places-that-wait/src_p03_corridor.mp4", "in": 2.6, "speed": 0.75, "dur": 4, "look": "yellow_office", "move": {"type": "drift", "amount": 0.03, "dir": [1, 0]}},
+  {"id": "s_pool",    "beat": "pool",    "share": 0.45, "asset": "local:mixkit.co_mixkit-4641-1080", "in": 2.0, "dur": 4, "look": "poolrooms", "move": {"type": "push", "amount": 0.06}, "frame_x": 0.5},
+  {"id": "s_water",   "beat": "pool",    "share": 0.2,  "asset": "local:mixkit.co_mixkit-40109-1080", "in": 4.0, "dur": 2, "look": "poolrooms", "move": {"type": "static"}, "frame_x": 0.65},
+  {"id": "s_baths",   "beat": "pool",    "share": 0.35, "asset": "file:exports/p01-summer-that-never-ended/p01-summer-that-never-ended_vertical.mp4", "in": 6.0, "dur": 3, "look": "poolrooms", "move": {"type": "rise", "amount": 0.04}},
+  {"id": "s_hotel",   "beat": "hotel",   "asset": "file:build/p02-why-does-this-place-feel-familiar/video_vertical_kokoro.mp4", "in": 33.0, "dur": 4, "look": "hotel", "move": {"type": "drift", "amount": 0.035, "dir": [-1, 0]}},
+  {"id": "s_waiting", "beat": "waiting", "asset": "file:build/p02-why-does-this-place-feel-familiar/video_vertical_kokoro.mp4", "in": 14.6, "dur": 3, "look": "mall", "move": {"type": "pull", "amount": 0.05}},
+  {"id": "s_stairs",  "beat": "stairs",  "asset": "file:build/p06-the-places-that-wait/src_stairs.mp4", "in": 0.0, "dur": 4, "look": "stairwell", "move": {"type": "static"}, "transition": {"type": "dip", "dur": 0.7}},
+  {"id": "s_end",     "beat": "end",     "asset": "file:exports/p01-summer-that-never-ended/p01-summer-that-never-ended_vertical.mp4", "in": 0.5, "dur": 4, "look": "poolrooms", "move": {"type": "push", "amount": 0.05}, "transition": {"type": "dissolve", "dur": 1.0}}
+ ],
+ "transition": {"type": "dissolve", "dur": 0.5},
+ "finish": {"grain": 0.04, "vignette": 0.3, "halation": 0.08}}

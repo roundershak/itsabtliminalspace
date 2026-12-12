@@ -1,0 +1,9 @@
+{"title": "The Places That Wait for You", "language": "en-us", "pronunciations": {},
+ "segments": [
+  {"id": "hook",    "text": "Some places don't end when you stop walking. They wait for you to come back.", "pause_after": 0.7},
+  {"id": "pool",    "text": "A pool with no swimmers. The water is still moving, like someone just left.", "pause_after": 0.7},
+  {"id": "hotel",   "text": "A hotel hallway where every door is a room you almost stayed in.", "pause_after": 0.6},
+  {"id": "waiting", "text": "A waiting room where your number is never called.", "pause_after": 0.6},
+  {"id": "stairs",  "text": "And a staircase that keeps going up, no matter how far you climb.", "pause_after": 0.8},
+  {"id": "end",     "text": "You've never been here. But you'll know it when you see it.", "pause_after": 1.2}
+ ]}

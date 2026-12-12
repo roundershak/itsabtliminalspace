@@ -1,0 +1,6 @@
+{"id": "p06-the-places-that-wait", "title": "The Places That Wait for You", "location": "Yellow office corridor · poolrooms · empty hotel · waiting room · impossible staircase",
+ "atmosphere": "B — Backrooms & Mystery (calm)", "content_format": "B — Narrated short (stock-first hybrid preview)", "formats": ["vertical"], "fps": 30,
+ "pipeline": "hybrid", "duration": "from_voiceover",
+ "voiceover": {"mode": "kokoro", "tail": 1.4, "kokoro": {"voice": "af_heart", "speed": 0.95}},
+ "subtitles": {"burn_in_variant": true, "style": "boxed"}, "audio": {"loudness_lufs": -14, "true_peak": -1.5},
+ "audience": "US", "language": "en-US"}
