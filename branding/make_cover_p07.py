@@ -57,7 +57,10 @@ def text_layer(size):
 def main(frame):
     plate = grade(extract(frame)); plate.save(OUT / 'layers' / '01_graded_plate.png')
     txt = text_layer(plate.size); txt.save(OUT / 'layers' / '02_text.png')
-    mark = mark_layer(plate.size, draw_symbol(1024)); mark.save(OUT / 'layers' / '03_brand_mark.png')
+    mark0 = mark_layer(plate.size, draw_symbol(1024))
+    dy = int(plate.size[1] * 0.36)  # move the channel mark below the sign (shared layer sits at 30% height)
+    mark = Image.new('RGBA', plate.size, (0, 0, 0, 0)); mark.alpha_composite(mark0.crop((0, 0, plate.size[0], plate.size[1] - dy)), (0, dy))
+    mark.save(OUT / 'layers' / '03_brand_mark.png')
     cover = Image.alpha_composite(Image.alpha_composite(plate.convert('RGBA'), txt), mark).convert('RGB')
     out = OUT / 'the_poolrooms_have_no_exit_cover_1080x1920.png'; cover.save(out); print(out)
 

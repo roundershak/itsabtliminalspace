@@ -1,0 +1,235 @@
+{
+ "notes": "Night poolrooms. One tiled acoustic throughout; tension builds with a low drone from the count; the final line ends underwater (muffled bed), then silence over the end card. Cues are keyed to the edit's shot ids.",
+ "mode": "backrooms",
+ "narration": "kokoro",
+ "music": true,
+ "loop": false,
+ "master": {
+  "lufs": -14,
+  "true_peak": -1.5
+ },
+ "sounds": [
+  {
+   "id": "p07_vent",
+   "backend": "procedural",
+   "recipe": "ventilation",
+   "params": {
+    "size": 1.4,
+    "pitch": 0.7
+   },
+   "seconds": 34,
+   "variations": 1,
+   "seed": 21,
+   "category": "ambience"
+  },
+  {
+   "id": "p07_lapping",
+   "backend": "procedural",
+   "recipe": "water_lapping",
+   "params": {
+    "density": 1.2
+   },
+   "seconds": 34,
+   "variations": 2,
+   "seed": 22,
+   "category": "ambience"
+  },
+  {
+   "id": "p07_drips",
+   "backend": "procedural",
+   "recipe": "drips",
+   "params": {
+    "rate": 0.45
+   },
+   "seconds": 20,
+   "variations": 2,
+   "seed": 23,
+   "category": "foley"
+  },
+  {
+   "id": "p07_under",
+   "backend": "procedural",
+   "recipe": "water_flow",
+   "params": {
+    "pitch": 0.35
+   },
+   "seconds": 4,
+   "variations": 1,
+   "seed": 24,
+   "category": "atmos"
+  }
+ ],
+ "tracks": {
+  "amb_main": {
+   "room": {
+    "name": "pool_hall",
+    "wet": 0.4
+   },
+   "fx": [
+    {
+     "hp": 35
+    }
+   ]
+  },
+  "foley": {
+   "room": {
+    "name": "pool_hall",
+    "wet": 0.65
+   }
+  },
+  "atmos": {
+   "fx": [
+    {
+     "lp": 500
+    }
+   ]
+  },
+  "music": {
+   "room": {
+    "name": "void",
+    "wet": 0.5
+   }
+  },
+  "transitions": {
+   "room": {
+    "name": "pool_hall",
+    "wet": 0.5
+   }
+  }
+ },
+ "ducking": [
+  {
+   "key": [
+    "dialogue"
+   ],
+   "targets": [
+    "music",
+    "amb_main"
+   ],
+   "depth_db": -7
+  }
+ ],
+ "allow_silence": true,
+ "duration": 29.533,
+ "cues": [
+  {
+   "id": "air",
+   "track": "amb_main",
+   "source": {
+    "library": "p07_vent"
+   },
+   "start": 0,
+   "end": "event:s_end-1.0",
+   "gain_db": -12,
+   "fade_in": 0.3,
+   "fade_out": 0.4,
+   "start_s": 0.0,
+   "end_s": 27.627,
+   "duration_s": 27.627
+  },
+  {
+   "id": "water",
+   "track": "amb_main",
+   "source": {
+    "library": "p07_lapping"
+   },
+   "start": 0,
+   "end": "event:s_end-1.0",
+   "gain_db": -3,
+   "fade_in": 0.3,
+   "fade_out": 0.4,
+   "notes": "warm water moving, as if someone just got out",
+   "start_s": 0.0,
+   "end_s": 27.627,
+   "duration_s": 27.627
+  },
+  {
+   "id": "drips",
+   "track": "foley",
+   "source": {
+    "library": "p07_drips"
+   },
+   "start": "event:s_water",
+   "end": "event:s_sign",
+   "gain_db": -9,
+   "pan": 0.25,
+   "start_s": 11.263,
+   "end_s": 18.845,
+   "duration_s": 7.582
+  },
+  {
+   "id": "drone",
+   "track": "music",
+   "source": {
+    "music": "drone",
+    "freqs": [
+     36.7,
+     55.0,
+     82.4
+    ]
+   },
+   "start": "event:s_count-0.6",
+   "end": "event:s_end",
+   "gain_db": -12,
+   "fade_in": 2.5,
+   "fade_out": 0.2,
+   "notes": "tension builds from the count to the twist; stops dead at the end card",
+   "start_s": 15.554,
+   "end_s": 28.627,
+   "duration_s": 13.073
+  },
+  {
+   "id": "dip_air",
+   "track": "transitions",
+   "source": {
+    "recipe": "wind",
+    "params": {
+     "pitch": 1.6,
+     "gust": 0.12
+    },
+    "seed": 7
+   },
+   "start": "event:s_sign-1.0",
+   "duration": 1.8,
+   "gain_db": -20,
+   "fade_in": 0.8,
+   "fade_out": 0.8,
+   "fx": [
+    {
+     "hp": 300
+    }
+   ],
+   "start_s": 17.845,
+   "end_s": 19.645,
+   "duration_s": 1.8
+  },
+  {
+   "id": "underwater",
+   "track": "atmos",
+   "source": {
+    "library": "p07_under"
+   },
+   "start": "event:s_end-1.3",
+   "end": "event:s_end",
+   "gain_db": 2,
+   "fade_in": 0.5,
+   "fade_out": 0.08,
+   "notes": "the camera goes under: everything muffled",
+   "start_s": 27.327,
+   "end_s": 28.627,
+   "duration_s": 1.3
+  },
+  {
+   "id": "voice",
+   "track": "dialogue",
+   "source": {
+    "voice": true
+   },
+   "start": 0,
+   "gain_db": 0,
+   "start_s": 0.0,
+   "end_s": 29.533,
+   "duration_s": 29.533
+  }
+ ]
+}
