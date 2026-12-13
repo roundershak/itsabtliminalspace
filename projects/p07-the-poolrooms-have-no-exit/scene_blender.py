@@ -39,7 +39,7 @@ def tile_mat(name='tile', color=(0.86, 0.87, 0.83), scale=3.3, mortar=(0.50, 0.5
 
 
 def pool_tile_mat():
-    return tile_mat('pooltile', (0.55, 0.82, 0.80), 3.3, (0.36, 0.55, 0.53))
+    return tile_mat('pooltile', (0.16, 0.62, 0.66), 3.3, (0.08, 0.36, 0.40))
 
 
 def water_mat():
@@ -51,7 +51,7 @@ def water_mat():
     n, l = m.node_tree.nodes, m.node_tree.links
     n.clear()
     out = n.new('ShaderNodeOutputMaterial')
-    tr = n.new('ShaderNodeBsdfTransparent'); tr.inputs['Color'].default_value = (0.70, 0.94, 0.90, 1)
+    tr = n.new('ShaderNodeBsdfTransparent'); tr.inputs['Color'].default_value = (0.30, 0.86, 0.86, 1)
     gl = n.new('ShaderNodeBsdfGlossy'); gl.inputs['Roughness'].default_value = 0.03
     fr = n.new('ShaderNodeFresnel'); fr.inputs['IOR'].default_value = 1.333
     tex = n.new('ShaderNodeTexNoise'); tex.inputs['Scale'].default_value = 1.6; tex.inputs['Detail'].default_value = 3.0
@@ -62,7 +62,7 @@ def water_mat():
     mix = n.new('ShaderNodeMixShader')
     l.new(fr.outputs[0], mix.inputs['Fac']); l.new(tr.outputs[0], mix.inputs[1]); l.new(gl.outputs[0], mix.inputs[2])
     l.new(mix.outputs[0], out.inputs['Surface'])
-    vol = n.new('ShaderNodeVolumeAbsorption'); vol.inputs['Color'].default_value = (0.55, 0.92, 0.88, 1); vol.inputs['Density'].default_value = 0.10
+    vol = n.new('ShaderNodeVolumeAbsorption'); vol.inputs['Color'].default_value = (0.08, 0.72, 0.74, 1); vol.inputs['Density'].default_value = 0.28
     l.new(vol.outputs[0], out.inputs['Volume'])
     mp.inputs['Location'].default_value = (0, 0, 0); mp.inputs['Location'].keyframe_insert('default_value', frame=1)
     mp.inputs['Location'].default_value = (0.5, 0.35, 0.7); mp.inputs['Location'].keyframe_insert('default_value', frame=240)
@@ -108,7 +108,7 @@ def water_plane(name, sx, sy, loc, depth=1.6):
 
 def daylight(strength=1.0):
     w = bpy.data.worlds.new('sky'); bpy.context.scene.world = w; w.use_nodes = True
-    bg = w.node_tree.nodes['Background']; bg.inputs['Color'].default_value = (0.92, 0.95, 1.0, 1); bg.inputs['Strength'].default_value = 1.0 * strength
+    bg = w.node_tree.nodes['Background']; bg.inputs['Color'].default_value = (0.92, 0.95, 1.0, 1); bg.inputs['Strength'].default_value = 0.4 * strength
     return w
 
 
@@ -166,7 +166,7 @@ def room_tunnel():
     box('floor', (6, 50, 0.2), (0, -18, -1.2), PT)
     water_plane('water', 5.2, 50, (0, -18), depth=1.2)
     for i in range(12):
-        skylight((0, -i * 3.2 - 1.6, 3.9), 1.2, 260)   # light falls in through every joint between rings
+        skylight((0, -i * 3.2 - 1.6, 3.9), 1.2, 420)   # light falls in through every joint between rings
     skylight((0, -40, 0.8), 3.0, 1200)                   # brighter at the far end
     return T
 
@@ -183,8 +183,8 @@ def room_stair():
     for k in range(22):
         a = k * 0.32; z = -0.6 + k * 0.24
         box(f'step{k}', (1.6, 0.5, 0.16), (math.cos(a) * 1.4, -8 + math.sin(a) * 1.4, z), T, rot=(0, 0, a))
-    skylight((0, -8, 6.2), 3.0, 3200)
-    skylight((-5, -3, 4.0), 5.0, 900)
+    skylight((0, -8, 6.2), 3.0, 1700)
+    skylight((-5, -3, 4.0), 5.0, 450)
     return T
 
 
@@ -243,7 +243,7 @@ def build_shot(ctx):
 
 def look(scene):
     # the engine's run.py sets the AgX look after build(); exposure is ours
-    scene.view_settings.exposure = 0.6
+    scene.view_settings.exposure = 0.15
 
 
 def build(ctx):
