@@ -11,10 +11,10 @@
    "dur": 4.239,
    "look": "poolrooms",
    "grade": {
-    "black": 0.04,
-    "white": 0.86,
-    "gamma": 1.0,
-    "saturation": 0.85,
+    "black": 0.045,
+    "white": 0.84,
+    "gamma": 0.97,
+    "saturation": 1.0,
     "warm": 0.0
    },
    "move": {
@@ -30,10 +30,10 @@
    "dur": 3.863,
    "look": "poolrooms",
    "grade": {
-    "black": 0.04,
-    "white": 0.86,
-    "gamma": 1.0,
-    "saturation": 0.85,
+    "black": 0.045,
+    "white": 0.84,
+    "gamma": 0.97,
+    "saturation": 1.0,
     "warm": 0.0
    },
    "move": {
@@ -49,10 +49,10 @@
    "dur": 3.161,
    "look": "poolrooms",
    "grade": {
-    "black": 0.04,
-    "white": 0.86,
-    "gamma": 1.0,
-    "saturation": 0.85,
+    "black": 0.045,
+    "white": 0.84,
+    "gamma": 0.97,
+    "saturation": 1.0,
     "warm": 0.0
    },
    "move": {
@@ -90,10 +90,10 @@
    "dur": 2.935,
    "look": "poolrooms",
    "grade": {
-    "black": 0.04,
-    "white": 0.86,
-    "gamma": 1.0,
-    "saturation": 0.85,
+    "black": 0.045,
+    "white": 0.84,
+    "gamma": 0.97,
+    "saturation": 1.0,
     "warm": 0.0
    },
    "move": {
@@ -108,10 +108,10 @@
    "dur": 2.691,
    "look": "poolrooms",
    "grade": {
-    "black": 0.04,
-    "white": 0.86,
-    "gamma": 1.0,
-    "saturation": 0.85,
+    "black": 0.045,
+    "white": 0.84,
+    "gamma": 0.97,
+    "saturation": 1.0,
     "warm": 0.0
    },
    "move": {
@@ -126,10 +126,10 @@
    "dur": 4.603,
    "look": "poolrooms",
    "grade": {
-    "black": 0.04,
-    "white": 0.86,
-    "gamma": 1.0,
-    "saturation": 0.85,
+    "black": 0.045,
+    "white": 0.84,
+    "gamma": 0.97,
+    "saturation": 1.0,
     "warm": 0.0
    },
    "move": {
@@ -148,10 +148,10 @@
    "dur": 5.179,
    "look": "poolrooms",
    "grade": {
-    "black": 0.04,
-    "white": 0.86,
-    "gamma": 1.0,
-    "saturation": 0.85,
+    "black": 0.045,
+    "white": 0.84,
+    "gamma": 0.97,
+    "saturation": 1.0,
     "warm": 0.0
    },
    "move": {
