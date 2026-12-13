@@ -6,6 +6,7 @@ Source plate: a frame of exports/p07-the-poolrooms-have-no-exit/vertical_kokoro/
 Outputs (new files only): branding/thumbnail/p07/the_poolrooms_have_no_exit_cover_1080x1920.png + layers/.
 Reuses the channel mark from make_branding.py so both covers share one identity.
 """
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -17,8 +18,8 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from make_branding import FONT, AMBER, OFFWHITE, draw_symbol, mark_layer  # noqa: E402
 
-VIDEO = ROOT.parent / 'exports/p07-the-poolrooms-have-no-exit/vertical_kokoro/final_video.mp4'
-OUT = ROOT / 'thumbnail' / 'p07'
+VIDEO = ROOT.parent / os.environ.get('P07_COVER_VIDEO', 'exports/p07-the-poolrooms-have-no-exit/vertical_kokoro/final_video.mp4')
+OUT = ROOT / 'thumbnail' / os.environ.get('P07_COVER_DIR', 'p07')   # a variant writes into its own folder
 
 
 def extract(frame):
