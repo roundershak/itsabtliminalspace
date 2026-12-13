@@ -44,7 +44,7 @@
    "id": "s_tiles",
    "beat": "repeat",
    "share": 0.45,
-   "asset": "file:build/p07-the-poolrooms-have-no-exit/blender/shot_stairs.mp4",
+   "asset": "file:build/p07-the-poolrooms-have-no-exit/blender/shot_stairs_v2.mp4",
    "in": 0.2,
    "dur": 3.161,
    "look": "poolrooms",
@@ -64,22 +64,20 @@
    "id": "s_water",
    "beat": "sound",
    "share": 0.4,
-   "asset": "local:mixkit.co_mixkit-40109-1080",
-   "in": 9.0,
+   "asset": "file:build/p07-the-poolrooms-have-no-exit/blender/shot_surface_v2.mp4",
+   "in": 0.2,
    "dur": 1.956,
    "look": "poolrooms",
    "grade": {
-    "black": 0.03,
-    "white": 0.68,
-    "gamma": 1.05,
-    "saturation": 0.6,
-    "warm": 0.03
+    "black": 0.045,
+    "white": 0.84,
+    "gamma": 0.97,
+    "saturation": 1.0,
+    "warm": 0.0
    },
    "move": {
-    "type": "push",
-    "amount": 0.05
-   },
-   "frame_x": 0.4
+    "type": "static"
+   }
   },
   {
    "id": "s_still",

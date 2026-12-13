@@ -212,7 +212,10 @@ def build_shot(ctx):
         cam_path([(1, (0.0, 3.0, 0.45), (92, 180)), (n, (0.0, -8.0, 0.4), (92, 180))], 18)
     elif SHOT == 'stairs':    # a spiral stair rising out of the water
         room_stair(); dur = 3.9; n = round(dur * fps)
-        cam_path([(1, (4.2, -1.8, 0.5), (100, 140)), (n, (3.4, -2.6, 0.9), (104, 130))], 20)
+        cam_path([(1, (3.3, -3.4, 0.5), (100, 140)), (n, (2.8, -4.0, 0.9), (104, 130))], 20)   # inside the shell (radius ~6.8)
+    elif SHOT == 'surface':   # "just the water, moving": low over the ripples, columns mirrored in it
+        room_hall(); dur = 2.6; n = round(dur * fps)
+        cam_path([(1, (3.0, -12.0, 0.9), (62, 205)), (n, (3.3, -12.7, 0.85), (64, 210))], 22)
     elif SHOT == 'still':     # the ladder and moving water: "like someone just got out"
         room_hall(); ladder(-8.2, -10.0); dur = 3.5; n = round(dur * fps)
         cam_path([(1, (-5.4, -6.0, 1.1), (62, 150)), (n, (-5.6, -6.4, 1.0), (60, 148))], 24)
