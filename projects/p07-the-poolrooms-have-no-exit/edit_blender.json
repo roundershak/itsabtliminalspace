@@ -1,0 +1,194 @@
+{
+ "format": "vertical",
+ "fps": 30,
+ "mode": "backrooms",
+ "shots": [
+  {
+   "id": "s_hook",
+   "beat": "hook",
+   "asset": "file:build/p07-the-poolrooms-have-no-exit/blender/shot_hook.mp4",
+   "in": 0.0,
+   "dur": 4.239,
+   "look": "poolrooms",
+   "grade": {
+    "black": 0.04,
+    "white": 0.86,
+    "gamma": 1.0,
+    "saturation": 0.85,
+    "warm": 0.0
+   },
+   "move": {
+    "type": "static"
+   }
+  },
+  {
+   "id": "s_glide",
+   "beat": "repeat",
+   "share": 0.55,
+   "asset": "file:build/p07-the-poolrooms-have-no-exit/blender/shot_tunnel.mp4",
+   "in": 0.2,
+   "dur": 3.863,
+   "look": "poolrooms",
+   "grade": {
+    "black": 0.04,
+    "white": 0.86,
+    "gamma": 1.0,
+    "saturation": 0.85,
+    "warm": 0.0
+   },
+   "move": {
+    "type": "static"
+   }
+  },
+  {
+   "id": "s_tiles",
+   "beat": "repeat",
+   "share": 0.45,
+   "asset": "file:build/p07-the-poolrooms-have-no-exit/blender/shot_stairs.mp4",
+   "in": 0.2,
+   "dur": 3.161,
+   "look": "poolrooms",
+   "grade": {
+    "black": 0.04,
+    "white": 0.86,
+    "gamma": 1.0,
+    "saturation": 0.85,
+    "warm": 0.0
+   },
+   "move": {
+    "type": "static"
+   },
+   "frame_x": 0.5
+  },
+  {
+   "id": "s_water",
+   "beat": "sound",
+   "share": 0.4,
+   "asset": "local:mixkit.co_mixkit-40109-1080",
+   "in": 9.0,
+   "dur": 1.956,
+   "look": "poolrooms",
+   "grade": {
+    "black": 0.03,
+    "white": 0.68,
+    "gamma": 1.05,
+    "saturation": 0.6,
+    "warm": 0.03
+   },
+   "move": {
+    "type": "push",
+    "amount": 0.05
+   },
+   "frame_x": 0.4
+  },
+  {
+   "id": "s_still",
+   "beat": "sound",
+   "share": 0.6,
+   "asset": "file:build/p07-the-poolrooms-have-no-exit/blender/shot_still.mp4",
+   "in": 0.3,
+   "dur": 2.935,
+   "look": "poolrooms",
+   "grade": {
+    "black": 0.04,
+    "white": 0.86,
+    "gamma": 1.0,
+    "saturation": 0.85,
+    "warm": 0.0
+   },
+   "move": {
+    "type": "static"
+   }
+  },
+  {
+   "id": "s_count",
+   "beat": "count",
+   "asset": "file:build/p07-the-poolrooms-have-no-exit/blender/shot_count.mp4",
+   "in": 0.4,
+   "dur": 2.691,
+   "look": "poolrooms",
+   "grade": {
+    "black": 0.04,
+    "white": 0.86,
+    "gamma": 1.0,
+    "saturation": 0.85,
+    "warm": 0.0
+   },
+   "move": {
+    "type": "static"
+   }
+  },
+  {
+   "id": "s_sign",
+   "beat": "sign",
+   "asset": "file:build/p07-the-poolrooms-have-no-exit/blender/shot_sign.mp4",
+   "in": 0.6,
+   "dur": 4.603,
+   "look": "poolrooms",
+   "grade": {
+    "black": 0.04,
+    "white": 0.86,
+    "gamma": 1.0,
+    "saturation": 0.85,
+    "warm": 0.0
+   },
+   "move": {
+    "type": "static"
+   },
+   "transition": {
+    "type": "dip",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "s_twist",
+   "beat": "twist",
+   "asset": "file:build/p07-the-poolrooms-have-no-exit/blender/shot_twist.mp4",
+   "in": 1.3,
+   "dur": 5.179,
+   "look": "poolrooms",
+   "grade": {
+    "black": 0.04,
+    "white": 0.86,
+    "gamma": 1.0,
+    "saturation": 0.85,
+    "warm": 0.0
+   },
+   "move": {
+    "type": "static"
+   },
+   "transition": {
+    "type": "dissolve",
+    "dur": 0.6
+   }
+  },
+  {
+   "id": "s_end",
+   "asset": "file:build/p07-the-poolrooms-have-no-exit/endcard.mp4",
+   "in": 0.0,
+   "dur": 0.9,
+   "move": {
+    "type": "static"
+   },
+   "grade": {
+    "black": 0.0,
+    "white": 0.9,
+    "gamma": 1.0,
+    "saturation": 1.0
+   },
+   "transition": {
+    "type": "cut"
+   }
+  }
+ ],
+ "transition": {
+  "type": "dissolve",
+  "dur": 0.4
+ },
+ "finish": {
+  "grain": 0.035,
+  "vignette": 0.3,
+  "halation": 0.08
+ },
+ "_note": "P07 Blender/Cycles daylight-poolrooms version. Durations frozen from the Kokoro beat timing (same as the delivered WebGL edit), so the existing mix and captions stay in sync."
+}
